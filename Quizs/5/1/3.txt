@@ -1,0 +1,60 @@
+Which of the following is a widely used programming language for building web applications?\n[1] PHP\n[2] Ruby\n[3] JavaScript\n[4] C#\n
+3
+What is the purpose of an SSL certificate on a website?\n[1] To encrypt data transmitted between the web server and browser\n[2] To increase internet speed\n[3] To store website data\n[4] To manage email accounts\n
+1
+Which of the following is a type of cybersecurity attack that involves gaining unauthorized access to a computer system by exploiting vulnerabilities?\n[1] Hacking\n[2] Phishing\n[3] Spoofing\n[4] Denial-of-service (DoS) attack\n
+1
+What does LAN stand for?\n[1] Local Area Network\n[2] Large Area Network\n[3] Linked Access Network\n[4] Limited Access Network\n
+1
+What technology allows users to interact with virtual environments in real-time?\n[1] Virtual Reality (VR)\n[2] Augmented Reality (AR)\n[3] Artificial Intelligence (AI)\n[4] Machine Learning (ML)\n
+1
+What is the purpose of a VPN in mobile devices?\n[1] To secure internet connections\n[2] To increase battery life\n[3] To manage contacts and calendars\n[4] To block unwanted calls and messages\n
+1
+What is the purpose of a router in a computer network?\n[1] To forward data packets between computer networks\n[2] To store and manage files\n[3] To provide power backup\n[4] To protect against viruses and malware\n
+1
+Which of the following is a popular cloud storage service provided by Microsoft?\n[1] iCloud\n[2] Dropbox\n[3] OneDrive\n[4] Google Drive\n
+3
+What is the purpose of a compiler in programming?\n[1] To translate source code into machine code\n[2] To organize files and folders\n[3] To manage internet connections\n[4] To create user interfaces\n
+1
+Which technology allows users to authenticate their identity based on unique physical characteristics such as fingerprints or facial features?\n[1] Biometric authentication\n[2] Two-factor authentication\n[3] Single sign-on\n[4] Token-based authentication\n
+1
+What does HTML stand for?\n[1] Hyper Text Markup Language\n[2] Hypertext Transfer Protocol\n[3] High-level Text Management Language\n[4] Home Tool Markup Language\n
+1
+What is the purpose of a DNS server?\n[1] To translate domain names into IP addresses\n[2] To store website data\n[3] To manage email accounts\n[4] To provide internet access\n
+1
+Which of the following is a popular programming language for data analysis and machine learning?\n[1] Python\n[2] Java\n[3] C++\n[4] Swift\n
+1
+What technology allows wireless communication between devices using electromagnetic fields?\n[1] RFID\n[2] NFC\n[3] Bluetooth\n[4] Wi-Fi\n
+2
+What is the purpose of an API (Application Programming Interface)?\n[1] To facilitate communication between software components\n[2] To organize files and folders\n[3] To manage hardware resources\n[4] To create user interfaces\n
+1
+What does CSS stand for?\n[1] Cascading Style Sheets\n[2] Computer System Services\n[3] Centralized Security System\n[4] Communication and Storage System\n
+1
+Which of the following is a popular version control system used by developers?\n[1] Git\n[2] SVN\n[3] Mercurial\n[4] CVS\n
+1
+What technology allows users to navigate a virtual environment using hand gestures and body movements?\n[1] Kinect\n[2] Oculus Rift\n[3] HTC Vive\n[4] PlayStation VR\n
+1
+What is the purpose of an IP address?\n[1] To identify a device on a network\n[2] To store website data\n[3] To manage email accounts\n[4] To provide internet access\n
+1
+What does SSH stand for?\n[1] Secure Socket Host\n[2] Secure Shell\n[3] Simple Secure Host\n[4] System Security Hub\n
+2
+Which of the following is a type of cloud computing service that provides virtualized computing resources over the internet?\n[1] IaaS\n[2] PaaS\n[3] SaaS\n[4] DaaS\n
+1
+What is the purpose of a firewall in a computer network?\n[1] To monitor and control incoming and outgoing network traffic\n[2] To provide internet access\n[3] To store website data\n[4] To manage email accounts\n
+1
+Which of the following is a type of software that is designed to cause harm to a computer system?\n[1] Malware\n[2] Firewall\n[3] Antivirus\n[4] Encryption software\n
+1
+What technology allows users to interact with computer systems using voice commands?\n[1] Voice recognition\n[2] Gesture recognition\n[3] Facial recognition\n[4] Eye tracking\n
+1
+What is the purpose of RAID in data storage?\n[1] To improve data reliability and performance\n[2] To compress data for storage\n[3] To manage network connections\n[4] To encrypt data transmission\n
+1
+Which of the following is a type of cybersecurity attack that involves tricking users into revealing sensitive information?\n[1] Phishing\n[2] Spoofing\n[3] Denial-of-service (DoS) attack\n[4] Man-in-the-middle attack\n
+1
+What technology allows users to access and control a computer remotely over a network connection?\n[1] Remote Desktop\n[2] Virtual Private Network (VPN)\n[3] SSH\n[4] Telnet\n
+1
+What is the purpose of a CAPTCHA?\n[1] To distinguish between humans and bots\n[2] To encrypt internet traffic\n[3] To compress files for storage\n[4] To manage email accounts\n
+1
+Which of the following is a type of cloud computing service that provides software applications over the internet?\n[1] SaaS\n[2] IaaS\n[3] PaaS\n[4] DaaS\n
+1
+What technology allows users to access computer resources remotely using a thin client?\n[1] Virtualization\n[2] VPN\n[3] Remote Desktop\n[4] Cloud computing\n
+3

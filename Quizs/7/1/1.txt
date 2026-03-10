@@ -1,0 +1,60 @@
+What is the capital of Israel?\n[1] Jerusalem \n[2] Tel Aviv \n[3] Haifa \n[4] Bethlehem\n
+1
+Who is known as the founder of Christianity?\n[1] Jesus Christ \n[2] Moses \n[3] Buddha \n[4] Muhammad\n
+1
+What is the holy book of Islam?\n[1] Quran \n[2] Bible \n[3] Vedas \n[4] Tripitaka\n
+1
+Who is the central figure in Buddhism?\n[1] Buddha \n[2] Jesus Christ \n[3] Krishna \n[4] Muhammad\n
+1
+What is the sacred text of Sikhism?\n[1] Guru Granth Sahib \n[2] Tripitaka \n[3] Vedas \n[4] Torah\n
+1
+Where was the Prophet Muhammad born?\n[1] Mecca \n[2] Medina \n[3] Jerusalem \n[4] Riyadh\n
+1
+Who is the first prophet in Islam?\n[1] Adam \n[2] Noah \n[3] Moses \n[4] Abraham\n
+1
+What is the holiest city in Hinduism?\n[1] Varanasi \n[2] Delhi \n[3] Mumbai \n[4] Mathura\n
+1
+Who is considered the founder of Sikhism?\n[1] Guru Nanak \n[2] Guru Gobind Singh \n[3] Guru Arjan Dev \n[4] Guru Tegh Bahadur\n
+1
+Which river is considered sacred in Hinduism?\n[1] Ganges \n[2] Nile \n[3] Amazon \n[4] Mississippi\n
+1
+What is the symbol of Judaism?\n[1] Star of David \n[2] Cross \n[3] Crescent moon \n[4] Om\n
+1
+What is the main religious text of Jainism?\n[1] Agamas \n[2] Vedas \n[3] Tripitaka \n[4] Guru Granth Sahib\n
+1
+What is the name of the holy month of fasting in Islam?\n[1] Ramadan \n[2] Shawwal \n[3] Dhul-Hijjah \n[4] Muharram\n
+1
+Who is the central figure in Zoroastrianism?\n[1] Zarathustra \n[2] Buddha \n[3] Confucius \n[4] Moses\n
+1
+What is the day of rest and worship in Judaism?\n[1] Sabbath \n[2] Sunday \n[3] Friday \n[4] Saturday\n
+1
+What is the largest branch of Christianity?\n[1] Catholicism \n[2] Eastern Orthodoxy \n[3] Protestantism \n[4] Anglicanism\n
+1
+Who is considered the founder of Confucianism?\n[1] Confucius \n[2] Laozi \n[3] Siddhartha Gautama \n[4] Zarathustra\n
+1
+What is the primary language of the Vedas?\n[1] Sanskrit \n[2] Arabic \n[3] Latin \n[4] Hebrew\n
+1
+Which prophet is associated with the construction of the Ark in Islam?\n[1] Noah \n[2] Abraham \n[3] David \n[4] Solomon\n
+1
+What is the central religious text of Taoism?\n[1] Tao Te Ching \n[2] Dhammapada \n[3] Bhagavad Gita \n[4] Analects\n
+1
+What is the holy book of Mormonism?\n[1] Book of Mormon \n[2] Quran \n[3] Vedas \n[4] Guru Granth Sahib\n
+1
+Who is the central figure in Bahá'í Faith?\n[1] Bahá'u'lláh \n[2] Muhammad \n[3] Jesus Christ \n[4] Moses\n
+1
+Which holiday commemorates the deliverance of the Jewish people from slavery in Egypt?\n[1] Passover \n[2] Yom Kippur \n[3] Hanukkah \n[4] Rosh Hashanah\n
+1
+What is the religious text of the Shinto religion?\n[1] Kojiki \n[2] Tao Te Ching \n[3] Analects \n[4] Rigveda\n
+1
+What is the largest branch of Islam?\n[1] Sunni \n[2] Shia \n[3] Sufi \n[4] Ibadi\n
+1
+Who is the central figure in the Rastafari movement?\n[1] Haile Selassie I \n[2] Marcus Garvey \n[3] Bob Marley \n[4] Peter Tosh\n
+1
+What is the religious text of the Baha'i Faith?\n[1] Kitáb-i-Aqdas \n[2] Book of Mormon \n[3] Quran \n[4] Torah\n
+1
+Who is the central figure in the Hindu epic, the Ramayana?\n[1] Rama \n[2] Krishna \n[3] Hanuman \n[4] Sita\n
+1
+What is the central religious text of the Latter-day Saint movement (Mormonism)?\n[1] Book of Mormon \n[2] Bible \n[3] Quran \n[4] Vedas\n
+1
+What is the name of the holy book of the ancient religion of Zoroastrianism?\n[1] Avesta \n[2] Rigveda \n[3] Bible \n[4] Torah\n
+1

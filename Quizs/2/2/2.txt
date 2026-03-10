@@ -1,0 +1,60 @@
+The Battle of Stalingrad was a decisive victory for Nazi Germany.\n[1] True\n[2] False\n
+2
+The Declaration of Independence was signed in Philadelphia.\n[1] True\n[2] False\n
+1
+The Treaty of Paris ended the American Revolutionary War.\n[1] True\n[2] False\n
+1
+The War of 1812 was fought between the United States and Great Britain.\n[1] True\n[2] False\n
+1
+The Code of Hammurabi is one of the earliest known sets of written laws.\n[1] True\n[2] False\n
+1
+The Louisiana Purchase doubled the size of the United States.\n[1] True\n[2] False\n
+1
+The Battle of the Alamo was a key event in the Texas Revolution.\n[1] True\n[2] False\n
+1
+The Treaty of Ghent ended the Napoleonic Wars.\n[1] True\n[2] False\n
+2
+The Black Plague was caused by a bacterium carried by fleas.\n[1] True\n[2] False\n
+1
+The fall of Constantinople marked the end of the Byzantine Empire.\n[1] True\n[2] False\n
+1
+The Battle of Stalingrad was a decisive victory for Nazi Germany.\n[1] True\n[2] False\n
+2
+The Declaration of Independence was signed in Philadelphia.\n[1] True\n[2] False\n
+1
+The Treaty of Paris ended the American Revolutionary War.\n[1] True\n[2] False\n
+1
+The War of 1812 was fought between the United States and Great Britain.\n[1] True\n[2] False\n
+1
+The Code of Hammurabi is one of the earliest known sets of written laws.\n[1] True\n[2] False\n
+1
+The Louisiana Purchase doubled the size of the United States.\n[1] True\n[2] False\n
+1
+The Battle of the Alamo was a key event in the Texas Revolution.\n[1] True\n[2] False\n
+1
+The Treaty of Ghent ended the Napoleonic Wars.\n[1] True\n[2] False\n
+2
+The Black Plague was caused by a bacterium carried by fleas.\n[1] True\n[2] False\n
+1
+The fall of Constantinople marked the end of the Byzantine Empire.\n[1] True\n[2] False\n
+1
+The Magna Carta was signed by King John of England in 1215.\n[1] True\n[2] False\n
+1
+The Industrial Revolution began in Britain in the 18th century.\n[1] True\n[2] False\n
+1
+The Battle of Hastings in 1066 resulted in the Norman conquest of England.\n[1] True\n[2] False\n
+1
+The Great Wall of China was built to keep out invaders from the north.\n[1] True\n[2] False\n
+1
+The Emancipation Proclamation freed all slaves in the United States.\n[1] True\n[2] False\n
+2
+The Berlin Wall fell in 1989, symbolizing the end of the Cold War.\n[1] True\n[2] False\n
+1
+The Treaty of Versailles officially ended World War I.\n[1] True\n[2] False\n
+1
+The Spanish Armada was defeated by England in 1588.\n[1] True\n[2] False\n
+1
+The Boxer Rebellion took place in China during the Qing Dynasty.\n[1] True\n[2] False\n
+1
+The Battle of Waterloo was Napoleon's final defeat.\n[1] True\n[2] False\n
+1

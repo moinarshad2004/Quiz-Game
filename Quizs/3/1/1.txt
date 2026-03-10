@@ -1,0 +1,60 @@
+What is the capital of Canada?\n[1] Toronto\n[2] Ottawa\n[3] Vancouver\n[4] Montreal\n
+1
+The Great Barrier Reef is located off the coast of which country?\n[1] Australia\n[2] Brazil\n[3] India\n[4] South Africa\n
+1
+Mount Everest is located in which mountain range?\n[1] Himalayas\n[2] Andes\n[3] Alps\n[4] Rockies\n
+1
+The longest river in the world is the...?\n[1] Nile\n[2] Amazon\n[3] Yangtze\n[4] Mississippi\n
+2
+Which of the following is not one of the Great Lakes of North America?\n[1] Superior\n[2] Michigan\n[3] Erie\n[4] Ontario\n
+3
+The Sahara Desert is located in which continent?\n[1] Africa\n[2] Asia\n[3] South America\n[4] Australia\n
+1
+What is the capital of Japan?\n[1] Tokyo\n[2] Kyoto\n[3] Osaka\n[4] Hiroshima\n
+1
+The Amazon Rainforest is primarily located in which country?\n[1] Brazil\n[2] Peru\n[3] Colombia\n[4] Venezuela\n
+1
+Which of the following countries is completely landlocked?\n[1] Switzerland\n[2] Japan\n[3] Australia\n[4] Paraguay\n
+1
+The city of Istanbul is located in which two continents?\n[1] Europe and Asia\n[2] Asia and Africa\n[3] Europe and Africa\n[4] Europe and Australia\n
+1
+The Panama Canal connects which two bodies of water?\n[1] Pacific Ocean and Indian Ocean\n[2] Mediterranean Sea and Red Sea\n[3] Atlantic Ocean and Caribbean Sea\n[4] North Sea and Baltic Sea\n
+3
+What is the capital of Italy?\n[1] Rome\n[2] Milan\n[3] Florence\n[4] Venice\n
+1
+The city of Cape Town is located in which country?\n[1] South Africa\n[2] Kenya\n[3] Nigeria\n[4] Tanzania\n
+1
+Which of the following countries is not in Scandinavia?\n[1] Sweden\n[2] Norway\n[3] Finland\n[4] Denmark\n
+3
+Lake Baikal, the deepest lake in the world, is located in which country?\n[1] Russia\n[2] Canada\n[3] China\n[4] Mongolia\n
+1
+The Strait of Gibraltar separates which two bodies of water?\n[1] Mediterranean Sea and Atlantic Ocean\n[2] Red Sea and Persian Gulf\n[3] Gulf of Mexico and Caribbean Sea\n[4] North Sea and Baltic Sea\n
+1
+What is the smallest country in the world?\n[1] Vatican City\n[2] Monaco\n[3] Nauru\n[4] San Marino\n
+1
+Which river is the longest in Europe?\n[1] Volga\n[2] Danube\n[3] Rhine\n[4] Elbe\n
+1
+What is the capital of Brazil?\n[1] Brasília\n[2] São Paulo\n[3] Rio de Janeiro\n[4] Salvador\n
+1
+Which of the following is not one of the Seven Wonders of the Ancient World?\n[1] Great Pyramid of Giza\n[2] Colosseum\n[3] Hanging Gardens of Babylon\n[4] Statue of Zeus at Olympia\n
+2
+What is the tallest mountain in Africa?\n[1] Mount Kilimanjaro\n[2] Mount Kenya\n[3] Mount Meru\n[4] Mount Elgon\n
+1
+The Gobi Desert is located in which two countries?\n[1] China and Mongolia\n[2] Russia and Kazakhstan\n[3] Iran and Iraq\n[4] Pakistan and Afghanistan\n
+1
+Which of the following cities is known as the "City of Love"?\n[1] Paris\n[2] Venice\n[3] Rome\n[4] Vienna\n
+1
+Which continent is the least populated?\n[1] Antarctica\n[2] Australia\n[3] Europe\n[4] Africa\n
+1
+The ancient city of Machu Picchu is located in which country?\n[1] Peru\n[2] Bolivia\n[3] Chile\n[4] Ecuador\n
+1
+What is the capital of South Africa?\n[1] Pretoria\n[2] Cape Town\n[3] Durban\n[4] Johannesburg\n
+1
+Which of the following is the largest island in the Mediterranean Sea?\n[1] Sicily\n[2] Sardinia\n[3] Cyprus\n[4] Crete\n
+1
+The city of Auckland is located in which country?\n[1] New Zealand\n[2] Australia\n[3] Fiji\n[4] Samoa\n
+1
+The Danube River flows through which European capital city?\n[1] Vienna\n[2] Budapest\n[3] Prague\n[4] Belgrade\n
+1
+Which of the following countries is located entirely within the Alps?\n[1] Switzerland\n[2] Austria\n[3] Italy\n[4] France\n
+1

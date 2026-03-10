@@ -1,0 +1,60 @@
+What is the chemical symbol for silver?\n[1] Si\n[2] Ag\n[3] Au\n[4] Hg\n
+2
+What is the capital of Canada?\n[1] Toronto\n[2] Ottawa\n[3] Vancouver\n[4] Montreal\n
+2
+Which planet is known as the "Morning Star" or "Evening Star"?\n[1] Venus\n[2] Mars\n[3] Jupiter\n[4] Mercury\n
+1
+What is the capital of Russia?\n[1] Moscow\n[2] Saint Petersburg\n[3] Novosibirsk\n[4] Vladivostok\n
+1
+Who wrote "The Great Gatsby"?\n[1] F. Scott Fitzgerald\n[2] Ernest Hemingway\n[3] Mark Twain\n[4] Harper Lee\n
+1
+What is the chemical symbol for oxygen?\n[1] O\n[2] Ox\n[3] On\n[4] Oz\n
+1
+What is the largest mammal in the world?\n[1] Elephant\n[2] Blue Whale\n[3] Giraffe\n[4] Hippopotamus\n
+2
+What is the capital of Italy?\n[1] Rome\n[2] Venice\n[3] Milan\n[4] Florence\n
+1
+What is the chemical symbol for carbon?\n[1] C\n[2] Ca\n[3] Cr\n[4] Co\n
+1
+What is the tallest tree in the world?\n[1] Giant Sequoia\n[2] Coast Redwood\n[3] Sitka Spruce\n[4] Douglas Fir\n
+2
+What is the chemical symbol for potassium?\n[1] P\n[2] K\n[3] Ko\n[4] Pt\n
+2
+Who wrote "1984"?\n[1] George Orwell\n[2] Aldous Huxley\n[3] Ray Bradbury\n[4] J.R.R. Tolkien\n
+1
+What is the smallest bone in the human body?\n[1] Femur\n[2] Tibia\n[3] Stapes\n[4] Ulna\n
+3
+What is the chemical symbol for lead?\n[1] Ld\n[2] L\n[3] Pb\n[4] Pl\n
+3
+What is the capital of Brazil?\n[1] Rio de Janeiro\n[2] São Paulo\n[3] Brasília\n[4] Salvador\n
+3
+Who discovered gravity?\n[1] Isaac Newton\n[2] Albert Einstein\n[3] Galileo Galilei\n[4] Nikola Tesla\n
+1
+What is the chemical symbol for helium?\n[1] He\n[2] H\n[3] Hy\n[4] L\n
+1
+What is the largest continent by population?\n[1] Africa\n[2] Asia\n[3] Europe\n[4] North America\n
+2
+What is the chemical symbol for silver?\n[1] Si\n[2] Ag\n[3] Au\n[4] Sv\n
+2
+What is the capital of Canada?\n[1] Toronto\n[2] Ottawa\n[3] Vancouver\n[4] Montreal\n
+2
+What is the chemical symbol for sodium?\n[1] Na\n[2] So\n[3] Sn\n[4] Sl\n
+1
+What is the largest mammal in the world?\n[1] Elephant\n[2] Blue Whale\n[3] Giraffe\n[4] Hippopotamus\n
+2
+What is the smallest planet in our solar system?\n[1] Earth\n[2] Mercury\n[3] Mars\n[4] Pluto\n
+2
+Which language is spoken in Brazil?\n[1] Spanish\n[2] Portuguese\n[3] Italian\n[4] French\n
+2
+What is the largest bird in the world?\n[1] Ostrich\n[2] Eagle\n[3] Albatross\n[4] Condor\n
+1
+What is the capital of China?\n[1] Beijing\n[2] Shanghai\n[3] Guangzhou\n[4] Hong Kong\n
+1
+Who is known as the father of modern physics?\n[1] Albert Einstein\n[2] Isaac Newton\n[3] Galileo Galilei\n[4] Nikola Tesla\n
+1
+What is the largest desert in the world?\n[1] Sahara\n[2] Gobi\n[3] Antarctic\n[4] Arabian\n
+1
+Who discovered penicillin?\n[1] Alexander Fleming\n[2] Louis Pasteur\n[3] Joseph Lister\n[4] Marie Curie\n
+1
+What is the chemical symbol for gold?\n[1] Au\n[2] Ag\n[3] Cu\n[4] Fe\n
+1

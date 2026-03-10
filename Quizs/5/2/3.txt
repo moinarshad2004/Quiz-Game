@@ -1,0 +1,60 @@
+The first version of the macOS operating system was released in 2000?\n[1]True\n[2]False\n
+2
+The company Apple was founded in the year 1971?\n[1]True\n[2]False\n
+2
+The term "algorithm" refers to a sequence of steps to solve a problem?\n[1]True\n[2]False\n
+1
+The first version of the iPhone was released in 2006?\n[1]True\n[2]False\n
+2
+The programming language Python is named after a snake?\n[1]True\n[2]False\n
+1
+The abbreviation "URL" stands for Uniform Resource Language?\n[1]True\n[2]False\n
+2
+The first version of the Microsoft Windows operating system was released in 1990?\n[1]True\n[2]False\n
+2
+The term "virus" refers to a type of malware that spreads through networks?\n[1]True\n[2]False\n
+1
+The first version of the Android operating system was released in 2008?\n[1]True\n[2]False\n
+1
+The term "ISP" stands for Internet Service Program?\n[1]True\n[2]False\n
+2
+The first version of the macOS operating system was released in 2003?\n[1]True\n[2]False\n
+2
+The term "SEO" stands for Search Engine Optimization?\n[1]True\n[2]False\n
+1
+The first version of the PlayStation gaming console was released in the 1980s?\n[1]True\n[2]False\n
+2
+The term "phablet" refers to a type of smartphone with a larger screen size?\n[1]True\n[2]False\n
+1
+The first version of the iOS operating system was named after a bird?\n[1]True\n[2]False\n
+2
+The term "browser" refers to a software application used to access information on the Internet?\n[1]True\n[2]False\n
+1
+The first version of the Windows operating system was released in 1981?\n[1]True\n[2]False\n
+2
+The abbreviation "WWW" stands for World Wide Web?\n[1]True\n[2]False\n
+1
+The first version of the macOS operating system was named after a city in California?\n[1]True\n[2]False\n
+1
+The term "captcha" stands for Completely Automated Public Turing test to tell Computers and Humans Apart?\n[1]True\n[2]False\n
+1
+The CPU (Central Processing Unit) is also known as the brain of the computer.\n[1]True\n[2]False\n
+1
+USB stands for Universal Serial Bus.\n[1]True\n[2]False\n
+1
+RAM (Random Access Memory) is non-volatile memory.\n[1]True\n[2]False\n
+2
+HTML is a programming language used for creating dynamic and interactive web pages.\n[1]True\n[2]False\n
+2
+A modem is a device used to convert digital signals into analog signals for transmission over telephone lines.\n[1]True\n[2]False\n
+1
+Wi-Fi is a type of wireless networking technology that uses radio waves to provide high-speed internet and network connections.\n[1]True\n[2]False\n
+1
+Linux is a proprietary operating system developed by Microsoft.\n[1]True\n[2]False\n
+2
+Bluetooth technology uses infrared light for communication between devices.\n[1]True\n[2]False\n
+2
+SSD (Solid State Drive) uses magnetic storage to store data.\n[1]True\n[2]False\n
+2
+JavaScript is a client-side scripting language commonly used for creating dynamic and interactive web pages.\n[1]True\n[2]False\n
+1

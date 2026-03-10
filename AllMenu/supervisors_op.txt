@@ -1,0 +1,18 @@
+                        < - - - - - - - - - - - - - - - - - - - -
+                                                                                  
+                        |-------------------------------------------------|
+                       |                 [1] Add Admin                     |
+                       |                 [2] Remove a Admin                |
+                       |            [3] Change Player to Admin             |
+                       |            [4] Change Admin to Player             |
+                       |                 [5] View Admins                   |
+                       |        [6] View Account removal requests          |
+                       |        [7] View Complaints\Bugs                   |
+                       |        [8] Remove solved complaints\Bugs          |
+                                                                                  
+                        | ----------------------------------------------- |
+                       |                    [0] LOG OUT                    |
+                       |                    [9] Exit                       |
+                        | ----------------------------------------------- |
+                                                                                  
+                      + ---------------------------------------------------- +

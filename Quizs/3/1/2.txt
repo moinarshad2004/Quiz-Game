@@ -1,0 +1,60 @@
+The city of Sydney is located in which country?\n[1] New Zealand\n[2] Australia\n[3] Fiji\n[4] Papua New Guinea\n
+2
+The capital of Spain is...?\n[1] Madrid\n[2] Barcelona\n[3] Valencia\n[4] Seville\n
+1
+The city of Dubai is located in which country?\n[1] United Arab Emirates\n[2] Qatar\n[3] Saudi Arabia\n[4] Bahrain\n
+1
+The country of Laos is bordered by which other country to the east?\n[1] Vietnam\n[2] Thailand\n[3] Cambodia\n[4] Myanmar\n
+1
+The city of Mumbai is located in which country?\n[1] India\n[2] Pakistan\n[3] Bangladesh\n[4] Sri Lanka\n
+1
+The Atacama Desert, one of the driest places on Earth, is located in which country?\n[1] Chile\n[2] Peru\n[3] Bolivia\n[4] Argentina\n
+1
+The Strait of Hormuz is strategically important because it connects which two bodies of water?\n[1] Persian Gulf and Red Sea\n[2] Gulf of Oman and Arabian Sea\n[3] Mediterranean Sea and Black Sea\n[4] Adriatic Sea and Ionian Sea\n
+2
+The city of Cairo is located on the banks of which river?\n[1] Nile\n[2] Amazon\n[3] Yangtze\n[4] Mississippi\n
+1
+The Galapagos Islands are a province of which country?\n[1] Ecuador\n[2] Colombia\n[3] Peru\n[4] Chile\n
+1
+The city of Vancouver is located in which Canadian province?\n[1] British Columbia\n[2] Alberta\n[3] Ontario\n[4] Quebec\n
+1
+The border between the United States and Mexico is defined by which river?\n[1] Rio Grande\n[2] Mississippi\n[3] Colorado\n[4] Columbia\n
+1
+Lake Titicaca, the highest navigable lake in the world, is located on the border of which two countries?\n[1] Peru and Bolivia\n[2] Bolivia and Chile\n[3] Argentina and Chile\n[4] Peru and Ecuador\n
+1
+The city of Stockholm is the capital of which country?\n[1] Sweden\n[2] Denmark\n[3] Norway\n[4] Finland\n
+1
+Which of the following countries does not have a coastline on the Mediterranean Sea?\n[1] Greece\n[2] Turkey\n[3] Lebanon\n[4] Bulgaria\n
+4
+Which African country is known as the "Land of a Thousand Hills"?\n[1] Rwanda\n[2] Kenya\n[3] Tanzania\n[4] Uganda\n
+1
+The city of Edinburgh is the capital of which country?\n[1] Scotland\n[2] Ireland\n[3] Wales\n[4] England\n
+1
+The city of Lima is the capital of which country?\n[1] Peru\n[2] Ecuador\n[3] Bolivia\n[4] Colombia\n
+1
+Lake Victoria, one of the largest freshwater lakes in the world, is located in which continent?\n[1] Africa\n[2] Asia\n[3] South America\n[4] North America\n
+1
+The island of Bora Bora is part of which group of islands?\n[1] Society Islands\n[2] Galapagos Islands\n[3] Maldives\n[4] Seychelles\n
+1
+Which river is the longest in South America?\n[1] Amazon\n[2] Paraguay\n[3] Orinoco\n[4] Magdalena\n
+1
+The Great Victoria Desert is located in which country?\n[1] Australia\n[2] South Africa\n[3] Argentina\n[4] Saudi Arabia\n
+1
+The city of Oslo is the capital of which country?\n[1] Norway\n[2] Sweden\n[3] Finland\n[4] Denmark\n
+1
+The Appalachian Mountains stretch across which part of the United States?\n[1] East\n[2] West\n[3] North\n[4] South\n
+1
+Lake Tanganyika is the second deepest lake in the world and is located in which continent?\n[1] Africa\n[2] Asia\n[3] South America\n[4] Europe\n
+1
+The Strait of Malacca connects which two bodies of water?\n[1] Indian Ocean and Pacific Ocean\n[2] South China Sea and Pacific Ocean\n[3] Andaman Sea and Bay of Bengal\n[4] Arabian Sea and Red Sea\n
+2
+Which of the following countries is not crossed by the equator?\n[1] Brazil\n[2] Kenya\n[3] Indonesia\n[4] Democratic Republic of the Congo\n
+4
+The city of Auckland is located in which country?\n[1] New Zealand\n[2] Australia\n[3] Fiji\n[4] Samoa\n
+1
+Which African country is known as the "Cradle of Humankind"?\n[1] South Africa\n[2] Ethiopia\n[3] Kenya\n[4] Tanzania\n
+1
+The city of Kuala Lumpur is the capital of which country?\n[1] Malaysia\n[2] Indonesia\n[3] Thailand\n[4] Philippines\n
+1
+Lake Malawi is located in which African country?\n[1] Malawi\n[2] Tanzania\n[3] Mozambique\n[4] Zambia\n
+1

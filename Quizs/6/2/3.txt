@@ -1,0 +1,60 @@
+The koala is a type of bear.\n[1]True\n[2]False\n
+2
+The Amazon rainforest is the largest rainforest in the world.\n[1]True\n[2]False\n
+1
+The orangutan is native to Africa.\n[1]True\n[2]False\n
+2
+The narwhal is a type of whale.\n[1]True\n[2]False\n
+1
+The bald eagle is not actually bald.\n[1]True\n[2]False\n
+1
+The Venus flytrap is a type of carnivorous plant.\n[1]True\n[2]False\n
+1
+The giant squid is the largest invertebrate.\n[1]True\n[2]False\n
+1
+The black mamba is a type of bird.\n[1]True\n[2]False\n
+2
+Penguins live exclusively in the Arctic.\n[1]True\n[2]False\n
+2
+The monarch butterfly migrates south for the winter.\n[1]True\n[2]False\n
+1
+Alligators are native to Australia.\n[1]True\n[2]False\n
+2
+Giraffes have the same number of neck vertebrae as humans.\n[1]True\n[2]False\n
+2
+Cheetahs are the fastest land animals.\n[1]True\n[2]False\n
+1
+The Tasmanian devil is a marsupial.\n[1]True\n[2]False\n
+1
+Polar bears are found in Antarctica.\n[1]True\n[2]False\n
+2
+The red panda is closely related to the giant panda.\n[1]True\n[2]False\n
+1
+All snakes are venomous.\n[1]True\n[2]False\n
+2
+Sharks are mammals.\n[1]True\n[2]False\n
+2
+The Tasmanian tiger is a type of tiger.\n[1]True\n[2]False\n
+2
+Elephants are the only mammals that cannot jump.\n[1]True\n[2]False\n
+1
+Dolphins are fish.\n[1]True\n[2]False\n
+2
+Bats are the only mammals that can fly.\n[1]True\n[2]False\n
+1
+A group of lions is called a "pride.\n[1]True\n[2]False\n"
+1
+Snails are insects.\n[1]True\n[2]False\n
+2
+Penguins can fly.\n[1]True\n[2]False\n
+2
+All spiders are venomous.\n[1]True\n[2]False\n
+2
+Komodo dragons are native to Africa.\n[1]True\n[2]False\n
+2
+Bees hibernate during the winter.\n[1]True\n[2]False\n
+2
+Whales are fish.\n[1]True\n[2]False\n
+2
+Sloths are fast-moving animals.\n[1]True\n[2]False\n
+2

@@ -1,0 +1,60 @@
+Puffins are found only in the Arctic region.\n[1]True\n[2]False\n
+2
+Wolves hunt in packs.\n[1]True\n[2]False\n
+1
+The horn of a rhinoceros is made of bone.\n[1]True\n[2]False\n
+1
+Killer whales are actually whales.\n[1]True\n[2]False\n
+1
+Starfish have brains.\n[1]True\n[2]False\n
+2
+The king cobra is the largest venomous snake.\n[1]True\n[2]False\n
+1
+Rabbits are rodents.\n[1]True\n[2]False\n
+2
+Ostriches are capable of flight.\n[1]True\n[2]False\n
+2
+The narwhal is known as the unicorn of the sea.\n[1]True\n[2]False\n
+1
+The rhinoceros is known for its excellent eyesight.\n[1]True\n[2]False\n
+2
+Bison are native to Africa.\n[1]True\n[2]False\n
+2
+The praying mantis is a carnivorous insect.\n[1]True\n[2]False\n
+1
+Pangolins are the only mammals covered in scales.\n[1]True\n[2]False\n
+1
+Coyotes are native to South America.\n[1]True\n[2]False\n
+2
+Pandas are more closely related to raccoons than bears.\n[1]True\n[2]False\n
+2
+The toucan is native to Asia.\n[1]True\n[2]False\n
+2
+The Arctic fox has fur that changes color with the seasons.\n[1]True\n[2]False\n
+1
+Crows are known for their exceptional intelligence.\n[1]True\n[2]False\n
+1
+The anaconda is the largest snake in the world.\n[1]True\n[2]False\n
+1
+Flamingos get their pink color from the food they eat.\n[1]True\n[2]False\n
+1
+Eagles are scavengers.\n[1]True\n[2]False\n
+2
+Polar bears are left-handed.\n[1]True\n[2]False\n
+2
+Mice are nocturnal animals.\n[1]True\n[2]False\n
+1
+Caterpillars have six legs.\n[1]True\n[2]False\n
+1
+Frogs are reptiles.\n[1]True\n[2]False\n
+2
+Armadillos can roll themselves into a ball.\n[1]True\n[2]False\n
+1
+Dolphins are fish.\n[1]True\n[2]False\n
+2
+Gorillas are primarily herbivores.\n[1]True\n[2]False\n
+1
+The great white shark is the largest shark species.\n[1]True\n[2]False\n
+2
+Hedgehogs are rodents.\n[1]True\n[2]False\n
+2

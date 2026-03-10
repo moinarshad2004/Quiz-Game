@@ -1,0 +1,60 @@
+The _______ is a protocol used for secure communication over a computer network.\n
+HTTPS
+_______ is a type of software that allows users to access and manage files stored on a remote server.\n
+FTP client
+The _______ is a device that converts digital signals from a computer into analog signals for transmission over telephone lines.\n
+Modem
+_______ is a programming language commonly used for building interactive and dynamic web pages.\n
+JavaScript
+The _______ is a device that converts sound waves into digital audio signals.\n
+Microphone
+_______ is a type of software that controls the hardware and software components of a computer system.\n
+Operating system
+The _______ is a device used to scan printed documents and convert them into digital format.\n
+Scanner
+_______ is a programming language commonly used for building web applications and server-side scripting.\n
+Python
+The _______ is a device that amplifies and converts digital signals into sound waves.\n
+Speaker
+_______ is a type of software that protects a computer system from unauthorized access.\n
+Firewall
+The _______ is a device that connects multiple computers together to share resources and communicate with each other.\n
+Network switch
+_______ is a programming language commonly used for building desktop applications and software.\n
+Java
+The _______ is a device used to store and retrieve digital data.\n
+Hard drive
+_______ is a type of computer memory that retains data even when the power is turned off.\n
+ROM
+The _______ is a device that converts digital signals into analog signals for display on a television or monitor.\n
+Graphics card
+_______ is a software application used for creating and editing digital images.\n
+Adobe Photoshop
+The _______ is a type of computer network that connects devices within a limited area, such as a home or office.\n
+LAN
+_______ is a programming language commonly used for building web servers and server-side applications.\n
+PHP
+The _______ is a software application used for creating and editing documents, spreadsheets, and presentations.\n
+Microsoft Office
+_______ is a type of software that simulates a physical computer system, allowing users to run multiple operating systems on a single machine.\n
+Virtualization software
+The _______ is a device that converts electrical signals into digital data for transmission over a computer network.\n
+Network interface card
+_______ is a programming language commonly used for building dynamic web applications and websites.\n
+Ruby
+The _______ is a device used to connect a computer to the internet using a telephone line.\n
+Dial-up modem
+_______ is a type of software that allows users to create, edit, and publish websites without writing code.\n
+Content Management System
+The _______ is a device that converts electrical signals from a computer into light signals for transmission over optical fibers.\n
+Optical transceiver
+_______ is a programming language commonly used for building scalable and high-performance web applications.\n
+Node.js
+The _______ is a software application used for managing and organizing digital photos.\n
+Adobe Lightroom
+_______ is a type of software that allows users to access and manage email messages.\n
+Email client
+The _______ is a device that converts digital signals from a computer into analog signals for transmission over a telephone line.\n
+Modem
+_______ is a programming language commonly used for building interactive web applications and games.\n
+HTML5

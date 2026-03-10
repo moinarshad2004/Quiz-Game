@@ -1,0 +1,60 @@
+The Earth is the fifth-largest planet in the solar system.\n[1] True\n[2] False\n
+2
+The Great Wall of China is visible from space.\n[1] True\n[2] False\n
+2
+The human body has four lungs.\n[1] True\n[2] False\n
+2
+The Atlantic Ocean is the largest ocean on Earth.\n[1] True\n[2] False\n
+2
+The Statue of Liberty was a gift from France to the United States.\n[1] True\n[2] False\n
+1
+The currency of Japan is the Yuan.\n[1] True\n[2] False\n
+2
+Mount Everest is located in the Himalayas.\n[1] True\n[2] False\n
+1
+Antarctica is the coldest place on Earth.\n[1] True\n[2] False\n
+1
+The Nile River is the longest river in the world.\n[1] True\n[2] False\n
+1
+The human body has 206 bones.\n[1] True\n[2] False\n
+1
+The Sahara Desert is the largest desert in the world.\n[1] True\n[2] False\n
+1
+The Mona Lisa was painted by Pablo Picasso.\n[1] True\n[2] False\n
+2
+Marie Curie discovered penicillin.\n[1] True\n[2] False\n
+2
+The primary ingredient in glass is sand.\n[1] True\n[2] False\n
+1
+The Sydney Opera House is located in Melbourne.\n[1] True\n[2] False\n
+2
+The Earth is the fifth-largest planet in the solar system.\n[1] True\n[2] False\n
+2
+The Great Wall of China is visible from space.\n[1] True\n[2] False\n
+2
+The human body has four lungs.\n[1] True\n[2] False\n
+2
+The Atlantic Ocean is the largest ocean on Earth.\n[1] True\n[2] False\n
+2
+The Statue of Liberty was a gift from France to the United States.\n[1] True\n[2] False\n
+1
+The currency of Japan is the Yuan.\n[1] True\n[2] False\n
+2
+Mount Everest is located in the Himalayas.\n[1] True\n[2] False\n
+1
+Antarctica is the coldest place on Earth.\n[1] True\n[2] False\n
+1
+The Nile River is the longest river in the world.\n[1] True\n[2] False\n
+1
+The human body has 206 bones.\n[1] True\n[2] False\n
+1
+The Sahara Desert is the largest desert in the world.\n[1] True\n[2] False\n
+1
+The Mona Lisa was painted by Pablo Picasso.\n[1] True\n[2] False\n
+2
+Marie Curie discovered penicillin.\n[1] True\n[2] False\n
+2
+The primary ingredient in glass is sand.\n[1] True\n[2] False\n
+1
+The Sydney Opera House is located in Melbourne.\n[1] True\n[2] False\n
+2

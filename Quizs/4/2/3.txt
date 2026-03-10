@@ -1,0 +1,60 @@
+14-5=9?\n[1]True\n[2]False\n
+2
+36*4=144?\n[1]True\n[2]False\n
+1
+30/5=6?\n[1]True\n[2]False\n
+1
+20-8=12?\n[1]True\n[2]False\n
+2
+16*6=90?\n[1]True\n[2]False\n
+2
+50/5=10?\n[1]True\n[2]False\n
+1
+40-12=28?\n[1]True\n[2]False\n
+1
+12*6=72?\n[1]True\n[2]False\n
+1
+35/7=5?\n[1]True\n[2]False\n
+1
+18-10=8?\n[1]True\n[2]False\n
+1
+28*4=112?\n[1]True\n[2]False\n
+1
+24/2=11?\n[1]True\n[2]False\n
+2
+15-8=7?\n[1]True\n[2]False\n
+1
+20*4=80?\n[1]True\n[2]False\n
+1
+25/2=13?\n[1]True\n[2]False\n
+2
+The square root of 144 is an irrational number.\n[1]True\n[2]False\n
+2
+A prime number can only be divided by 1 and itself.\n[1]True\n[2]False\n
+1
+The sum of any two even numbers is always an even number.\n[1]True\n[2]False\n
+1
+An acute angle is greater than 90 degrees.\n[1]True\n[2]False\n
+2
+In a right-angled triangle, the side opposite the right angle is called the hypotenuse.\n[1]True\n[2]False\n
+1
+The circumference of a circle is equal to the diameter multiplied by Pi.\n[1]True\n[2]False\n
+1
+The equation x^2+5x−6=0 has two real roots.\n[1]True\n[2]False\n
+1
+All prime numbers greater than 2 are odd.\n[1]True\n[2]False\n
+1
+The sum of the interior angles of a triangle is 180 degrees.\n[1]True\n[2]False\n
+1
+The number 0 is an even number.\n[1]True\n[2]False\n
+1
+The function 𝑓(𝑥)=𝑥 square is a linear function.\n[1]True\n[2]False\n
+2
+A polygon with 5 sides is called a pentagon.\n[1]True\n[2]False\n
+1
+The Fibonacci sequence starts with the numbers 0 and 1.\n[1]True\n[2]False\n
+1
+In Roman numerals, the letter 'C' represents the number 50.\n[1]True\n[2]False\n
+2
+The perimeter of a square is equal to four times its side length.\n[1]True\n[2]False\n
+1

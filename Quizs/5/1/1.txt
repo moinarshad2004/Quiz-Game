@@ -1,0 +1,60 @@
+What does CPU stand for?\n[1] Central Programming Unit\n[2] Central Processing Unit\n[3] Computer Processing Unit[4] Central Power Unit\n
+2
+Which of the following is not a programming language?\n[1] Java\n[2] HTML\n[3] CSS[4] JPEG\n
+4
+What does HTML stand for?\n[1] Hyper Text Markup Language\n[2] Hyperlinks and Text Markup Language\n[3] Home Tool Markup Language[4] Hyperlinks and Tables Markup Language\n
+1
+What type of storage is non-volatile and retains its data even when powered off?\n[1] RAM\n[2] ROM\n[3] Cache[4] SSD\n
+2
+What is the purpose of a firewall in computer networking?\n[1] To block unauthorized access\n[2] To improve internet speed\n[3] To increase storage capacity[4] To encrypt data transmission\n
+1
+Which of the following is a popular version control system used by developers?\n[1] Git\n[2] BitTorrent\n[3] FTP[4] SSH\n
+1
+What does ISP stand for?\n[1] Internet Service Provider\n[2] Internet Security Protocol\n[3] Internal System Processor[4] Integrated Service Provider\n
+1
+Which of the following is a type of malware that encrypts files and demands payment for their release?\n[1] Trojan horse\n[2] Adware\n[3] Ransomware[4] Spyware\n
+3
+What is the main purpose of an operating system?\n[1] To manage hardware resources\n[2] To provide internet connectivity\n[3] To create web pages[4] To analyze data\n
+1
+What technology allows wireless communication between devices over short distances?\n[1] Bluetooth\n[2] Ethernet\n[3] NFC[4] Wi-Fi\n
+1
+What does PDF stand for?\n[1] Portable Document Format\n[2] Personal Data File\n[3] Primary Document File[4] Printed Document Format\n
+1
+What is the purpose of a VPN?\n[1] To encrypt internet traffic\n[2] To increase processor speed\n[3] To store data online[4] To reduce latency\n
+1
+What does URL stand for?\n[1] Uniform Resource Locator\n[2] Universal Reference Link\n[3] Unified Resource Listing[4] Universal Resource Language\n
+1
+Which of the following is a type of computer virus that replicates itself and spreads to other computers?\n[1] Worm\n[2] Trojan horse\n[3] Spyware[4] Adware\n
+1
+What is the main function of RAM in a computer?\n[1] To permanently store data\n[2] To temporarily store data\n[3] To process data[4] To display graphics\n
+2
+Which programming language is commonly used for developing web applications?\n[1] JavaScript\n[2] Python\n[3] C++[4] Swift\n
+1
+What does LAN stand for?\n[1] Local Area Network\n[2] Large Area Network\n[3] Linked Access Network[4] Limited Access Network\n
+1
+What is the function of an SSD in a computer?\n[1] To store operating system files\n[2] To increase internet speed\n[3] To provide additional RAM[4] To store data persistently\n
+4
+What is the purpose of DNS?\n[1] To translate domain names to IP addresses\n[2] To encrypt internet traffic\n[3] To store website data[4] To manage email accounts\n
+1
+Which of the following is a cloud computing service provided by Amazon?\n[1] Azure\n[2] Google Cloud Platform\n[3] IBM Cloud[4] Amazon Web Services (AWS)\n
+4
+What is the purpose of a router in a computer network?\n[1] To connect multiple devices and route data between them\n[2] To store files and documents\n[3] To provide power backup[4] To protect against viruses and malware\n
+1
+What technology is used to transmit data over short distances using infrared light?\n[1] NFC\n[2] Wi-Fi\n[3] Bluetooth[4] Infrared\n
+4
+What does HTML stand for?\n[1] Hyper Text Markup Language\n[2] Hyperlink and Text Management Language\n[3] High-level Text Management Language[4] Hyperlink and Text Markup Language\n
+1
+Which programming language is used for building Android applications?\n[1] Java\n[2] Python\n[3] Swift[4] C++\n
+1
+What is the purpose of an API?\n[1] To facilitate communication between software components\n[2] To organize files and folders\n[3] To manage hardware resources[4] To create user interfaces\n
+1
+What is the function of a GPU in a computer?\n[1] To process graphics\n[2] To manage network connections\n[3] To store files[4] To process audio\n
+1
+What is the purpose of encryption?\n[1] To secure data by encoding it\n[2] To compress files for storage\n[3] To organize data in databases[4] To increase processor speed\n
+1
+What technology allows users to interact with computers using touch-sensitive screens?\n[1] Touchscreen\n[2] Voice recognition\n[3] Optical character recognition[4] Biometric authentication\n
+1
+What does DNS stand for?\n[1] Domain Name System\n[2] Data Networking System\n[3] Digital Network Service[4] Distributed Network Security\n
+1
+Which of the following is a popular cloud storage service provided by Google?\n[1] iCloud\n[2] Dropbox\n[3] OneDrive[4] Google Drive\n
+4

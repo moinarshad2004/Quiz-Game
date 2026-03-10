@@ -1,0 +1,60 @@
+The Hundred Years' War was fought between France and England.\n[1] True\n[2] False\n
+1
+The Spanish Inquisition targeted Jews, Muslims, and other non-Christians in Spain.\n[1] True\n[2] False\n
+1
+The Treaty of Utrecht ended the War of the Spanish Succession.\n[1] True\n[2] False\n
+1
+The Battle of Tours in 732 stopped the advance of the Islamic Umayyad Caliphate into Europe.\n[1] True\n[2] False\n
+1
+The Monroe Doctrine was issued by the United States in 1823 to oppose European colonization in the Americas.\n[1] True\n[2] False\n
+1
+The Battle of Gettysburg was the turning point of the American Civil War.\n[1] True\n[2] False\n
+1
+The Treaty of Nanking ended the First Opium War between Britain and China.\n[1] True\n[2] False\n
+1
+The Trail of Tears refers to the forced relocation of Native American tribes from the southeastern United States.\n[1] True\n[2] False\n
+1
+The Treaty of Brest-Litovsk ended Russian involvement in World War I.\n[1] True\n[2] False\n
+1
+The Cultural Revolution in China was initiated by Mao Zedong in the 1960s.\n[1] True\n[2] False\n
+1
+The Great Depression began with the Wall Street Crash of 1929.\n[1] True\n[2] False\n
+1
+The Crusades were a series of religious wars fought between Christians and Muslims for control of the Holy Land.\n[1] True\n[2] False\n
+1
+The Treaty of Guadalupe Hidalgo ended the Mexican-American War.\n[1] True\n[2] False\n
+1
+The Cultural Revolution in China aimed to preserve traditional Chinese culture.\n[1] True\n[2] False\n
+2
+The Battle of Midway was a turning point in the Pacific Theater of World War II.\n[1] True\n[2] False\n
+1
+The Treaty of Paris in 1783 recognized the independence of the United States from Britain.\n[1] True\n[2] False\n
+1
+The Fall of the Berlin Wall marked the reunification of East and West Germany.\n[1] True\n[2] False\n
+1
+The Opium Wars were fought between China and Japan in the 19th century.\n[1] True\n[2] False\n
+2
+The French and Indian War was part of the Seven Years' War.\n[1] True\n[2] False\n
+1
+The Bolshevik Revolution in Russia led to the rise of Vladimir Lenin and the Soviet Union.\n[1] True\n[2] False\n
+1
+The Battle of Stalingrad was a decisive victory for the Soviet Union during World War II.\n[1] True\n[2] False\n
+1
+The Treaty of Tordesillas divided the New World between Spain and Portugal in 1494.\n[1] True\n[2] False\n
+1
+The Code of Hammurabi is one of the earliest known sets of written laws.\n[1] True\n[2] False\n
+1
+The Boston Tea Party was a protest against the British tax on tea in the American colonies.\n[1] True\n[2] False\n
+1
+The Battle of Thermopylae was fought between the Greeks and the Persians in 480 BCE.\n[1] True\n[2] False\n
+1
+The Mayflower Compact was the first governing document of Plymouth Colony.\n[1] True\n[2] False\n
+1
+The Battle of the Bulge was the last major German offensive campaign on the Western Front during World War II.\n[1] True\n[2] False\n
+1
+The Treaty of Ghent ended the War of 1812 between the United States and Britain.\n[1] True\n[2] False\n
+1
+The Taj Mahal was built by Shah Jahan as a mausoleum for his wife Mumtaz Mahal.\n[1] True\n[2] False\n
+1
+The Black Death, also known as the Bubonic Plague, originated in China in the 14th century.\n[1] True\n[2] False\n
+1

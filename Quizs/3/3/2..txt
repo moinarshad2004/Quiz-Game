@@ -1,0 +1,60 @@
+The capital of France is _______.\n
+Paris
+The largest volcano on Earth is _______.\n
+Mauna Loa
+The largest freshwater lake by volume in the world is _______.\n
+Lake Baikal
+The tallest waterfall in the world is _______.\n
+Angel Falls
+The largest hot desert in Asia is the _______.\n
+Arabian Desert
+The longest river in Europe is the _______.\n
+Volga
+The largest glacier in the world is the _______.\n
+Lambert Glacier
+The smallest ocean in the world is the _______.\n
+Arctic Ocean
+The capital of South Africa is _______.\n
+Pretoria
+The highest capital city in the world is _______.\n
+La Paz, Bolivia
+The largest island country in the world is _______.\n
+Indonesia
+The driest desert in the world is the _______.\n
+Atacama Desert
+The deepest lake in the world is _______.\n
+Lake Baikal
+The largest river in South America is the _______.\n
+Amazon
+The longest mountain range in the world is the _______.\n
+Andes
+The largest city in Australia is _______.\n
+Sydney
+The capital of Argentina is _______.\n
+Buenos Aires
+The highest mountain range in Europe is the _______.\n
+Alps
+The largest island in the Mediterranean Sea is _______.\n
+Sicily
+The largest canyon in the world is the _______.\n
+Grand Canyon
+The capital of Egypt is _______.\n
+Cairo
+The largest saltwater lake in the world is the _______.\n
+Caspian Sea
+The largest sand desert in the world is the _______.\n
+Sahara Desert
+The largest peninsula in the world is _______.\n
+Arabian Peninsula
+The capital of India is _______.\n
+New Delhi
+The highest peak in North America is _______.\n
+Denali (formerly known as Mount McKinley)
+The largest island in the Caribbean is _______.\n
+Cuba
+The largest city in South America is _______.\n
+São Paulo, Brazil
+The capital of Spain is _______.\n
+Madrid
+The largest river in Africa is the _______.\n
+Nile

@@ -1,0 +1,60 @@
+The Guru Granth Sahib is the central religious scripture of Christianity.\n[1]True\n[2]False\n
+2
+Judaism has no concept of heaven or hell.\n[1]True\n[2]False\n
+1
+Islam prohibits the consumption of alcohol.\n[1]True\n[2]False\n
+1
+Hinduism teaches the concept of dharma.\n[1]True\n[2]False\n
+1
+Buddhism was founded by Laozi.\n[1]True\n[2]False\n
+2
+Christianity originated in the Middle East.\n[1]True\n[2]False\n
+1
+The Hajj is a pilgrimage to Jerusalem.\n[1]True\n[2]False\n
+2
+Sikhism was founded by Guru Nanak.\n[1]True\n[2]False\n
+1
+Judaism has no concept of the soul.\n[1]True\n[2]False\n
+2
+The Dalai Lama is the spiritual leader of Buddhism.\n[1]True\n[2]False\n
+1
+Islam teaches the belief in one God, Allah.\n[1]True\n[2]False\n
+1
+Hinduism is the second largest religion in the world.\n[1]True\n[2]False\n
+1
+Buddhism teaches the Four Noble Truths.\n[1]True\n[2]False\n
+1
+Christianity has no concept of sin.\n[1]True\n[2]False\n
+2
+The Golden Temple is a sacred site in Islam.\n[1]True\n[2]False\n
+2
+Sikhism prohibits the consumption of meat.\n[1]True\n[2]False\n
+2
+Judaism considers Jerusalem a holy city.\n[1]True\n[2]False\n
+1
+The Bodhi Tree is a sacred site in Hinduism.\n[1]True\n[2]False\n
+2
+Islam recognizes Jesus as a prophet.\n[1]True\n[2]False\n
+1
+Buddhism teaches the Eightfold Path.\n[1]True\n[2]False\n
+1
+Christianity is monotheistic.\n[1]True\n[2]False\n
+1
+The Golden Temple is a Sikh holy site.\n[1]True\n[2]False\n
+1
+The Torah contains the teachings of Jesus.\n[1]True\n[2]False\n
+2
+The Quran is written in Arabic.\n[1]True\n[2]False\n
+1
+Sikhism originated in the 15th century in the Punjab region.\n[1]True\n[2]False\n
+1
+The Western Wall is a sacred site in Judaism.\n[1]True\n[2]False\n
+1
+The Bhagavad Gita is part of the Hindu epic Mahabharata.\n[1]True\n[2]False\n
+1
+Buddhism teaches the concept of nirvana.\n[1]True\n[2]False\n
+1
+Christianity celebrates Christmas as the birth of Jesus Christ.\n[1]True\n[2]False\n
+1
+The Kaaba is a sacred site in Islam.\n[1]True\n[2]False\n
+1

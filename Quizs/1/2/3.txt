@@ -1,0 +1,60 @@
+The Pacific Ocean is the largest ocean on Earth.\n[1] True\n[2] False\n
+1
+The capital of Australia is Sydney.\n[1] True\n[2] False\n
+2
+The sun rises in the west and sets in the east.\n[1] True\n[2] False\n
+2
+Diamonds are made of carbon.\n[1] True\n[2] False\n
+1
+The Amazon River is the longest river in the world.\n[1] True\n[2] False\n
+1
+Mount Kilimanjaro is the highest mountain in Africa.\n[1] True\n[2] False\n
+1
+The United Kingdom is made up of four countries.\n[1] True\n[2] False\n
+1
+The Great Barrier Reef is located in the Atlantic Ocean.\n[1] True\n[2] False\n
+2
+The Eiffel Tower is located in London.\n[1] True\n[2] False\n
+2
+The human body has three kidneys.\n[1] True\n[2] False\n
+2
+The currency of Switzerland is the Euro.\n[1] True\n[2] False\n
+2
+Mozart was born in Germany.\n[1] True\n[2] False\n
+2
+The Amazon Rainforest produces 20% of the world's oxygen.\n[1] True\n[2] False\n
+1
+The Mona Lisa was stolen from the Louvre Museum in Paris.\n[1] True\n[2] False\n
+1
+The Great Wall of China was built in the 15th century.\n[1] True\n[2] False\n
+2
+The Nile River is the longest river in the world.\n[1] True\n[2] False\n
+1
+Canada is the largest country by land area in the world.\n[1] True\n[2] False\n
+1
+The Earth is flat.\n[1] True\n[2] False\n
+2
+Penguins are mammals.\n[1] True\n[2] False\n
+2
+Mount Everest is located in the Himalayas.\n[1] True\n[2] False\n
+1
+The Statue of Liberty was a gift from France to the United States.\n[1] True\n[2] False\n
+1
+The equator passes through Brazil.\n[1] True\n[2] False\n
+1
+The primary colors are red, yellow, and blue.\n[1] True\n[2] False\n
+1
+Alexander Graham Bell invented the telephone.\n[1] True\n[2] False\n
+1
+The International Space Station (ISS) orbits the moon.\n[1] True\n[2] False\n
+2
+The Sydney Opera House is located in New Zealand.\n[1] True\n[2] False\n
+2
+The Declaration of Independence was signed in 1776.\n[1] True\n[2] False\n
+1
+The currency of China is the yen.\n[1] True\n[2] False\n
+2
+The Mona Lisa was painted by Vincent van Gogh.\n[1] True\n[2] False\n
+2
+The Suez Canal connects the Mediterranean Sea with the Red Sea.\n[1] True\n[2] False\n
+1

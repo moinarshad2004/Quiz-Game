@@ -1,0 +1,60 @@
+What is the capital of France?\n[1] Paris\n[2] London\n[3] Berlin\n[4] Rome\n
+1
+What is the largest planet in our solar system?\n[1] Jupiter\n[2] Saturn\n[3] Neptune\n[4] Mars\n
+1
+Which country is known as the Land of the Rising Sun?\n[1] China\n[2] Japan\n[3] India\n[4] Korea\n
+2
+What is the chemical symbol for water?\n[1] H2O\n[2] CO2\n[3] NaCl\n[4] O2\n
+1
+Who painted the Mona Lisa?\n[1] Vincent van Gogh\n[2] Leonardo da Vinci\n[3] Pablo Picasso\n[4] Michelangelo\n
+2
+What is the longest river in the world?\n[1] Nile\n[2] Amazon\n[3] Yangtze\n[4] Mississippi\n
+1
+In which city is the Eiffel Tower located?\n[1] London\n[2] Paris\n[3] Rome\n[4] New York\n
+2
+What is the currency of Japan?\n[1] Yuan\n[2] Euro\n[3] Dollar\n[4] Yen\n
+4
+Which planet is known as the Red Planet?\n[1] Mars\n[2] Venus\n[3] Mercury\n[4] Saturn\n
+1
+Who wrote "Romeo and Juliet"?\n[1] William Shakespeare\n[2] Charles Dickens\n[3] Jane Austen\n[4] Mark Twain\n
+1
+What is the tallest mammal in the world?\n[1] Horse\n[2] Giraffe\n[3] Elephant\n[4] Whale\n
+2
+What is the largest ocean on Earth?\n[1] Atlantic\n[2] Arctic\n[3] Indian\n[4] Pacific\n
+4
+What is the capital of Spain?\n[1] Madrid\n[2] Barcelona\n[3] Lisbon\n[4] Rome\n
+1
+What is the chemical symbol for gold?\n[1] Au\n[2] Ag\n[3] Cu\n[4] Fe\n
+1
+Who wrote "To Kill a Mockingbird"?\n[1] Harper Lee\n[2] Mark Twain\n[3] F. Scott Fitzgerald\n[4] Ernest Hemingway\n
+1
+What is the chemical symbol for iron?\n[1] Ir\n[2] Fe\n[3] Au\n[4] Ag\n
+2
+What is the smallest planet in our solar system?\n[1] Earth\n[2] Mercury\n[3] Mars\n[4] Pluto\n
+2
+Which language is spoken in Brazil?\n[1] Spanish\n[2] Portuguese\n[3] Italian\n[4] French\n
+2
+What is the largest bird in the world?\n[1] Ostrich\n[2] Eagle\n[3] Albatross\n[4] Condor\n
+1
+What is the chemical symbol for sodium?\n[1] Na\n[2] Co\n[3] Sn\n[4] Si\n
+1
+What is the capital of China?\n[1] Beijing\n[2] Shanghai\n[3] Guangzhou\n[4] Hong Kong\n
+1
+Who is known as the father of modern physics?\n[1] Albert Einstein\n[2] Isaac Newton\n[3] Galileo Galilei\n[4] Nikola Tesla\n
+1
+What is the largest desert in the world?\n[1] Sahara\n[2] Gobi\n[3] Antarctic\n[4] Arabian\n
+1
+Who discovered penicillin?\n[1] Alexander Fleming\n[2] Louis Pasteur\n[3] Joseph Lister\n[4] Marie Curie\n
+1
+What is the chemical symbol for silver?\n[1] Si\n[2] Ag\n[3] Au\n[4] Hg\n
+2
+Which river is known as the "River of Gold"?\n[1] Nile\n[2] Amazon\n[3] Congo\n[4] Orinoco\n
+4
+What is the largest city in Europe by population?\n[1] Moscow\n[2] Istanbul\n[3] London\n[4] Paris\n
+1
+What is the capital of South Korea?\n[1] Seoul\n[2] Busan\n[3] Incheon\n[4] Daegu\n
+1
+Which country is known as the "Pearl of Africa"?\n[1] Tanzania\n[2] Uganda\n[3] Kenya\n[4] Zimbabwe\n
+2
+Who discovered the structure of DNA?\n[1] James Watson\n[2] Francis Crick\n[3] Rosalind Franklin\n[4] Maurice Wilkins\n
+2

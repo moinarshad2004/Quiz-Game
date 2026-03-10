@@ -1,0 +1,60 @@
+The first computer was invented in the 19th century?\n[1]True\n[2]False\n
+2
+HTML stands for Hyper Text Markup Language?\n[1]True\n[2]False\n
+1
+Google was founded in the year 1998?\n[1]True\n[2]False\n
+1
+The iPhone was first released in 2005?\n[1]True\n[2]False\n
+2
+Java is a programming language?\n[1]True\n[2]False\n
+1
+Bluetooth technology uses infrared to communicate between devices?\n[1]True\n[2]False\n
+2
+Linux is a type of operating system?\n[1]True\n[2]False\n
+1
+The World Wide Web was invented by Tim Berners-Lee?\n[1]True\n[2]False\n
+1
+USB stands for Universal Serial Bus?\n[1]True\n[2]False\n
+1
+Facebook was launched in 2004?\n[1]True\n[2]False\n
+1
+The first email was sent in the 1970s?\n[1]True\n[2]False\n
+1
+Adobe Photoshop is a video editing software?\n[1]True\n[2]False\n
+2
+The Windows operating system was first released in the 1980s?\n[1]True\n[2]False\n
+1
+The "@" symbol is used to represent "at" in email addresses?\n[1]True\n[2]False\n
+1
+The first iPhone was released in 2007?\n[1]True\n[2]False\n
+1
+HTML5 is the latest version of the HTML standard?\n[1]True\n[2]False\n
+1
+Python is a widely-used programming language?\n[1]True\n[2]False\n
+1
+Microsoft was founded by Steve Jobs and Steve Wozniak?\n[1]True\n[2]False\n
+2
+Twitter was launched in 2006?\n[1]True\n[2]False\n
+2
+The abbreviation "URL" stands for Uniform Resource Locator?\n[1]True\n[2]False\n
+1
+YouTube was created in 2005?\n[1]True\n[2]False\n
+1
+The term "WYSIWYG" stands for "What You See Is What You Get"?\n[1]True\n[2]False\n
+1
+The programming language C++ was developed by Microsoft?\n[1]True\n[2]False\n
+2
+Instagram was launched in 2010?\n[1]True\n[2]False\n
+1
+The first version of Windows was released in 1985?\n[1]True\n[2]False\n
+1
+The term "blog" is short for "web log"?\n[1]True\n[2]False\n
+1
+The company Apple was founded in the year 1976?\n[1]True\n[2]False\n
+1
+The abbreviation "PDF" stands for Portable Document Format?\n[1]True\n[2]False\n
+1
+The PlayStation gaming console was developed by Microsoft?\n[1]True\n[2]False\n
+2
+The abbreviation "HTTP" stands for HyperText Transfer Protocol?\n[1]True\n[2]False\n
+1

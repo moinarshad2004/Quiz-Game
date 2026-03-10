@@ -1,0 +1,60 @@
+The Nile River flows through Egypt and Sudan.\n[1] True\n[2] False\n
+1
+Mount Everest is the highest mountain in the world.\n[1] True\n[2] False\n
+1
+The city of Perth is located on the east coast of Australia.\n[1] True\n[2] False\n
+2
+The Panama Canal connects the Atlantic and Pacific Oceans.\n[1] True\n[2] False\n
+1
+The city of Los Angeles is located in the state of Florida.\n[1] True\n[2] False\n
+2
+The capital of New Zealand is Wellington.\n[1] True\n[2] False\n
+1
+The Arctic Circle passes through Canada.\n[1] True\n[2] False\n
+1
+The city of Cairo is located in Iraq.\n[1] True\n[2] False\n
+2
+Mount Fuji is located in South Korea.\n[1] True\n[2] False\n
+2
+Lake Titicaca is the largest lake in South America.\n[1] True\n[2] False\n
+1
+The city of Sydney is located on the east coast of Australia.\n[1] True\n[2] False\n
+1
+The Atacama Desert is located in Africa.\n[1] True\n[2] False\n
+2
+Lake Baikal is the deepest lake in the world.\n[1] True\n[2] False\n
+1
+The city of Buenos Aires is the capital of Brazil.\n[1] True\n[2] False\n
+2
+The Danube River is the longest river in Europe.\n[1] True\n[2] False\n
+1
+The island of Madagascar is located off the east coast of Africa.\n[1] True\n[2] False\n
+1
+Mount Kilimanjaro is located in Kenya.\n[1] True\n[2] False\n
+2
+The city of Toronto is the capital of Canada.\n[1] True\n[2] False\n
+2
+The Great Wall of China stretches over 8,000 kilometers.\n[1] True\n[2] False\n
+1
+The city of Singapore is located on an island.\n[1] True\n[2] False\n
+1
+The city of Moscow is situated on the Volga River.\n[1] True\n[2] False\n
+2
+The Himalayas are the highest mountain range in the world.\n[1] True\n[2] False\n
+1
+Lake Superior is the largest freshwater lake by surface area in the world.\n[1] True\n[2] False\n
+1
+The capital of Argentina is Buenos Aires.\n[1] True\n[2] False\n
+1
+The city of Vancouver is located in the province of Ontario.\n[1] True\n[2] False\n
+2
+Mount Vesuvius is located in Greece.\n[1] True\n[2] False\n
+2
+The city of Berlin is the capital of Austria.\n[1] True\n[2] False\n
+2
+The Kalahari Desert is located in South America.\n[1] True\n[2] False\n
+2
+The city of Rio de Janeiro is located in Brazil.\n[1] True\n[2] False\n
+1
+The island of Borneo is divided among three countries: Indonesia, Malaysia, and the Philippines.\n[1] True\n[2] False\n
+1

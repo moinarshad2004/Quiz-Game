@@ -1,0 +1,60 @@
+The Great Barrier Reef is located off the coast of Brazil.\n[1] True\n[2] False\n
+2
+Lake Titicaca is the highest navigable lake in the world.\n[1] True\n[2] False\n
+1
+The city of Cairo is located on the banks of the Nile River.\n[1] True\n[2] False\n
+1
+The Amazon River is the longest river in the world.\n[1] True\n[2] False\n
+1
+Mount Everest is the tallest mountain in the world.\n[1] True\n[2] False\n
+1
+The city of Tokyo is located on the island of Honshu.\n[1] True\n[2] False\n
+1
+The city of Dubai is the capital of the United Arab Emirates.\n[1] True\n[2] False\n
+2
+The Sahara Desert is the largest hot desert in the world.\n[1] True\n[2] False\n
+1
+The Panama Canal connects the Atlantic Ocean to the Pacific Ocean.\n[1] True\n[2] False\n
+1
+The city of Istanbul is located in Europe and Asia.\n[1] True\n[2] False\n
+1
+The city of Amsterdam is the capital of Denmark.\n[1] True\n[2] False\n
+2
+The city of Kuala Lumpur is the capital of Thailand.\n[1] True\n[2] False\n
+2
+The island of Corsica is a territory of Italy.\n[1] True\n[2] False\n
+2
+The city of Reykjavik is the capital of Norway.\n[1] True\n[2] False\n
+2
+The city of Cape Town is located in South Africa.\n[1] True\n[2] False\n
+1
+The city of Sydney is located on the west coast of Australia.\n[1] True\n[2] False\n
+2
+The Dead Sea is the saltiest body of water on Earth.\n[1] True\n[2] False\n
+1
+The city of Helsinki is the capital of Sweden.\n[1] True\n[2] False\n
+2
+The island of Sicily is part of Greece.\n[1] True\n[2] False\n
+2
+Mount Kilimanjaro is located in Tanzania.\n[1] True\n[2] False\n
+1
+The city of Jakarta is the capital of Indonesia.\n[1] True\n[2] False\n
+1
+Lake Victoria is the largest lake in Africa by surface area.\n[1] True\n[2] False\n
+1
+The city of Athens is the capital of Greece.\n[1] True\n[2] False\n
+1
+The city of Warsaw is the capital of Poland.\n[1] True\n[2] False\n
+1
+The island of Madagascar is part of the African continent.\n[1] True\n[2] False\n
+1
+The city of Helsinki is located in Finland.\n[1] True\n[2] False\n
+1
+The Gobi Desert is located in Africa.\n[1] True\n[2] False\n
+2
+The city of Brasília is the capital of Brazil.\n[1] True\n[2] False\n
+1
+The city of Rome is located in Spain.\n[1] True\n[2] False\n
+2
+The city of Bangkok is the capital of Thailand.\n[1] True\n[2] False\n
+1

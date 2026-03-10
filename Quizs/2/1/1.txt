@@ -1,0 +1,60 @@
+Who was the first President of the United States of America?\n[1] George Washington\n[2] Thomas Jefferson\n[3] Abraham Lincoln\n[4] John Adams\n
+1
+The French Revolution began in which year?\n[1] 1789\n[2] 1799\n[3] 1809\n[4] 1819\n
+1
+The ancient city of Rome was founded in which legendary year?\n[1] 753 BC\n[2] 509 BC\n[3] 627 BC\n[4] 401 BC\n
+1
+Who was the first female Prime Minister of the United Kingdom?\n[1] Margaret Thatcher\n[2] Theresa May\n[3] Indira Gandhi\n[4] Queen Elizabeth II\n
+1
+The Magna Carta, signed in 1215, limited the power of which English monarch?\n[1] King John\n[2] King Henry VIII\n[3] King Richard the Lionheart\n[4] Queen Elizabeth I\n
+1
+The Battle of Waterloo, where Napoleon was defeated, took place in which year?\n[1] 1815\n[2] 1825\n[3] 1835\n[4] 1845\n
+1
+Who was the first Emperor of the Roman Empire?\n[1] Augustus\n[2] Julius Caesar\n[3] Nero\n[4] Constantine\n
+1
+The Renaissance began in which country?\n[1] Italy\n[2] France\n[3] England\n[4] Spain\n
+1
+The Berlin Wall fell in which year, marking the end of the Cold War?\n[1] 1989\n[2] 1991\n[3] 1985\n[4] 1995\n
+1
+Who was the first woman to fly solo across the Atlantic Ocean?\n[1] Amelia Earhart\n[2] Bessie Coleman\n[3] Harriet Quimby\n[4] Anne Morrow Lindbergh\n
+1
+The Battle of Hastings in 1066 led to the Norman conquest of which country?\n[1] England\n[2] France\n[3] Scotland\n[4] Ireland\n
+1
+The Treaty of Versailles ended which major conflict?\n[1] World War I\n[2] World War II\n[3] Cold War\n[4] Korean War\n
+1
+Who was the first woman to win a Nobel Prize?\n[1] Marie Curie\n[2] Mother Teresa\n[3] Rosa Parks\n[4] Malala Yousafzai\n
+1
+The Great Wall of China was primarily built to protect against invasions from which group?\n[1] Mongols\n[2] Vikings\n[3] Persians\n[4] Huns\n
+1
+The American Civil War began in which year?\n[1] 1861\n[2] 1865\n[3] 1871\n[4] 1859\n
+1
+The "shot heard 'round the world" refers to the first shot fired in which conflict?\n[1] American Revolutionary War\n[2] World War I\n[3] Civil War\n[4] War of 1812\n
+1
+The Battle of Stalingrad was a turning point in which conflict?\n[1] World War II\n[2] World War I\n[3] Cold War\n[4] Russian Revolution\n
+1
+Who was the longest-reigning monarch in British history?\n[1] Queen Victoria\n[2] Queen Elizabeth II\n[3] King George III\n[4] Queen Elizabeth I\n
+1
+The Industrial Revolution began in which country?\n[1] England\n[2] France\n[3] United States\n[4] Germany\n
+1
+Who wrote the "Communist Manifesto" with Karl Marx?\n[1] Friedrich Engels\n[2] Leon Trotsky\n[3] Vladimir Lenin\n[4] Joseph Stalin\n
+1
+The Cuban Missile Crisis occurred in which year?\n[1] 1962\n[2] 1956\n[3] 1960\n[4] 1964\n
+1
+The Battle of Thermopylae took place during which war?\n[1] Greco-Persian Wars\n[2] Peloponnesian War\n[3] Punic Wars\n[4] Persian Wars\n
+1
+The "Trail of Tears" refers to the forced relocation of which Native American tribe?\n[1] Cherokee\n[2] Sioux\n[3] Apache\n[4] Navajo\n
+1
+The Boston Tea Party occurred in response to which British policy?\n[1] Tea Act\n[2] Stamp Act\n[3] Intolerable Acts\n[4] Coercive Acts\n
+1
+The Boxer Rebellion took place in which country?\n[1] China\n[2] Japan\n[3] Korea\n[4] Vietnam\n
+1
+The Treaty of Ghent, signed in 1814, ended which war?\n[1] War of 1812\n[2] Napoleonic Wars\n[3] French Revolution\n[4] Crimean War\n
+1
+Who was the first Emperor of Japan?\n[1] Emperor Jimmu\n[2] Emperor Meiji\n[3] Emperor Hirohito\n[4] Emperor Akihito\n
+1
+The Louisiana Purchase was made by the United States from which country?\n[1] France\n[2] Spain\n[3] Britain\n[4] Mexico\n
+1
+The Battle of Gettysburg was a major turning point in which war?\n[1] American Civil War\n[2] American Revolutionary War\n[3] War of 1812\n[4] Spanish-American War\n
+1
+Who was the last monarch of Russia before the Russian Revolution?\n[1] Nicholas II\n[2] Catherine the Great\n[3] Ivan the Terrible\n[4] Peter the Great\n
+1

@@ -1,0 +1,60 @@
+What is the main function of a firewall in computer security?\n[1] To prevent unauthorized access\n[2] To speed up internet connections\n[3] To store data securely\n[4] To encrypt emails\n
+1
+Which of the following is a type of malware that disguises itself as legitimate software?\n[1] Trojan horse\n[2] Worm\n[3] Ransomware\n[4] Adware\n
+1
+What is the purpose of a proxy server?\n[1] To act as an intermediary between a user and the internet\n[2] To store website data\n[3] To provide internet access\n[4] To manage email accounts\n
+1
+What is the term for the practice of sending fraudulent emails to deceive individuals into revealing personal information?\n[1] Phishing\n[2] Spamming\n[3] Hacking\n[4] Spoofing\n
+1
+Which of the following is a type of cyber attack that floods a network with excessive traffic, causing it to become slow or unresponsive?\n[1] DDoS attack\n[2] Phishing attack\n[3] Malware attack\n[4] SQL injection attack\n
+1
+What does IoT stand for?\n[1] Internet of Things\n[2] Internet of Technology\n[3] Internet of Telecommunication\n[4] Internet of Tricks\n
+1
+Which programming language is commonly used for developing mobile applications?\n[1] Java\n[2] Swift\n[3] C#\n[4] Python\n
+2
+What is the purpose of a QR code?\n[1] To store data in a machine-readable format\n[2] To generate random passwords\n[3] To encrypt emails\n[4] To organize files and folders\n
+1
+What technology allows users to make wireless payments using their smartphones?\n[1] NFC\n[2] RFID\n[3] Bluetooth\n[4] Wi-Fi\n
+1
+What does VPN stand for?\n[1] Virtual Private Network\n[2] Very Personal Network\n[3] Virtual Public Network\n[4] Visual Processing Network\n
+1
+Which of the following is not a web browser?\n[1] Chrome\n[2] Firefox\n[3] Safari\n[4] Java\n
+4
+What is the purpose of HTML5?\n[1] To create and structure web content\n[2] To encrypt internet traffic\n[3] To compress files for storage\n[4] To manage hardware resources\n
+1
+Which of the following is a type of cloud computing service that provides virtualized computing resources over the internet?\n[1] IaaS\n[2] SaaS\n[3] PaaS\n[4] DaaS\n
+1
+What technology allows users to access computer resources and applications over the internet instead of on local machines?\n[1] Cloud computing\n[2] Virtual reality\n[3] Augmented reality\n[4] Machine learning\n
+1
+What is the purpose of a cookie in web browsing?\n[1] To store user data\n[2] To block pop-up ads\n[3] To improve internet speed\n[4] To encrypt emails\n
+1
+What is the purpose of a cache in computer architecture?\n[1] To temporarily store frequently accessed data\n[2] To permanently store data\n[3] To process data\n[4] To display graphics\n
+1
+Which of the following is a type of network security protocol used to secure internet connections?\n[1] SSL\n[2] HTTP\n[3] FTP\n[4] SMTP\n
+1
+What is the purpose of a pop-up blocker in a web browser?\n[1] To prevent unwanted pop-up advertisements\n[2] To increase internet speed\n[3] To store website data\n[4] To manage email accounts\n
+1
+What technology allows for secure authentication based on biometric data?\n[1] Biometric authentication\n[2] Two-factor authentication\n[3] Single sign-on\n[4] VPN\n
+1
+What does SQL stand for?\n[1] Structured Query Language\n[2] Secure Query Language\n[3] Server Query Language\n[4] System Query Language\n
+1
+Which of the following is a type of attack that involves injecting malicious SQL code into a database?\n[1] SQL injection attack\n[2] DDoS attack\n[3] Phishing attack\n[4] Ransomware attack\n
+1
+What is the purpose of a CAPTCHA?\n[1] To distinguish between humans and bots\n[2] To encrypt internet traffic\n[3] To compress files for storage\n[4] To manage email accounts\n
+1
+Which of the following is a type of cloud computing service that provides software applications over the internet?\n[1] SaaS\n[2] IaaS\n[3] PaaS\n[4] DaaS\n
+1
+What technology allows users to access computer resources remotely using a thin client?\n[1] Virtualization\n[2] VPN\n[3] Remote Desktop\n[4] Cloud computing\n
+3
+What is the purpose of a spam filter in email systems?\n[1] To block unwanted email messages\n[2] To store email attachments\n[3] To manage email accounts\n[4] To encrypt email communication\n
+1
+What technology allows users to make voice calls over the internet?\n[1] VoIP\n[2] VPN\n[3] FTP\n[4] DNS\n
+1
+Which of the following is a type of network that connects devices within a limited area, such as a home or office?\n[1] LAN\n[2] WAN\n[3] MAN\n[4] PAN\n
+1
+What is the purpose of a data center?\n[1] To store and manage computer systems and associated components\n[2] To provide internet access\n[3] To encrypt internet traffic\n[4] To process data\n
+1
+What is the purpose of a VPN tunnel?\n[1] To encrypt internet traffic\n[2] To increase internet speed\n[3] To store website data\n[4] To manage email accounts\n
+1
+Which of the following is a type of attack that involves tricking users into revealing sensitive information?\n[1] Phishing attack\n[2] DDoS attack\n[3] SQL injection attack\n[4] Ransomware attack\n
+1

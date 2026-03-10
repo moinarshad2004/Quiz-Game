@@ -1,0 +1,60 @@
+The Star of David is a symbol associated with Hinduism.\n[1]True\n[2]False\n
+2
+The Prophet Muhammad was born in Mecca.\n[1]True\n[2]False\n
+1
+The Eightfold Path is central to Sikhism.\n[1]True\n[2]False\n
+2
+Judaism is one of the oldest religions in the world.\n[1]True\n[2]False\n
+1
+Islam considers Abraham as a prophet.\n[1]True\n[2]False\n
+1
+The concept of karma is central to Islam.\n[1]True\n[2]False\n
+2
+Christianity believes in the Trinity.\n[1]True\n[2]False\n
+1
+The Ganges River is sacred to Buddhists.\n[1]True\n[2]False\n
+2
+Sikhism originated in the 17th century.\n[1]True\n[2]False\n
+2
+Judaism follows the teachings of the Torah.\n[1]True\n[2]False\n
+1
+The term "mosque" refers to a Christian place of worship.\n[1]True\n[2]False\n
+2
+Hinduism has no concept of reincarnation.\n[1]True\n[2]False\n
+2
+Islam has five pillars of faith.\n[1]True\n[2]False\n
+1
+The Western Wall is located in Jerusalem.\n[1]True\n[2]False\n
+1
+The caste system is a fundamental belief in Buddhism.\n[1]True\n[2]False\n
+2
+Sikhism teaches the equality of all people.\n[1]True\n[2]False\n
+1
+The term "synagogue" refers to a Muslim place of worship.\n[1]True\n[2]False\n
+2
+Judaism has no concept of a holy land.\n[1]True\n[2]False\n
+2
+The Quran is divided into chapters called surahs.\n[1]True\n[2]False\n
+1
+The Torah is written in Hebrew.\n[1]True\n[2]False\n
+1
+The Star of David is a symbol associated with Hinduism.\n[1]True\n[2]False\n
+2
+Mecca is the holiest city in Islam.\n[1]True\n[2]False\n
+1
+The Quran is the holy book of Judaism.\n[1]True\n[2]False\n
+2
+Christianity and Islam are both Abrahamic religions.\n[1]True\n[2]False\n
+1
+Jainism originated in ancient China.\n[1]True\n[2]False\n
+2
+The Ganges River is sacred in Hinduism.\n[1]True\n[2]False\n
+1
+The Five Pillars of Islam include fasting during Ramadan.\n[1]True\n[2]False\n
+1
+Moses is a prophet in Christianity, Judaism, and Islam.\n[1]True\n[2]False\n
+1
+The Lotus Flower is a symbol of purity in Buddhism.\n[1]True\n[2]False\n
+1
+The Torah is the central religious text of Christianity.\n[1]True\n[2]False\n
+2

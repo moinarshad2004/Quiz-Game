@@ -1,0 +1,60 @@
+The _______ is considered the "brain" of a computer.\n
+CPU
+_______ is the process of encoding information into a format that can be read and understood by computers.\n
+Data encoding
+The _______ is a device used to input data into a computer.\n
+Keyboard
+_______ is a programming language commonly used for web development.\n
+HTML
+The _______ is a high-speed data storage device used in computers.\n
+SSD
+_______ is the process of transforming raw data into useful information.\n
+Data processing
+The _______ is a device that connects multiple computers together in a network.\n
+Router
+_______ is the branch of technology dealing with the design, construction, and use of computers and computer systems.\n
+Computer Science
+_______ is a programming language commonly used for building mobile applications.\n
+Java
+The _______ is a software program that enables users to interact with a computer system.\n
+Operating System
+_______ is a type of software that replicates itself and spreads to other computers.\n
+Computer virus
+The _______ is a device that displays output from a computer.\n
+Monitor
+_______ is a technique used to protect sensitive information by encoding it into unreadable formats.\n
+Encryption
+The _______ is a device used to store and retrieve digital information.\n
+HDD
+_______ is the process of transferring data from a computer to a remote server.\n
+Uploading
+The _______ is a programming language commonly used for data analysis and machine learning.\n
+Python
+_______ is the process of analyzing data to extract meaningful patterns and insights.\n
+Data mining
+The _______ is a type of computer memory that stores frequently accessed data for faster retrieval.\n
+Cache
+_______ is a wireless technology used for short-range communication between devices.\n
+Bluetooth
+The _______ is a type of computer network that spans a large geographical area.\n
+WAN
+_______ is the process of converting analog signals into digital signals.\n
+Analog-to-Digital Conversion
+The _______ is a protocol used for sending and receiving email over the internet.\n
+SMTP
+_______ is a programming language commonly used for building dynamic web applications.\n
+JavaScript
+The _______ is a type of computer memory that stores program instructions and data that are currently in use.\n
+RAM
+_______ is the process of organizing and storing data in a structured manner.\n
+Data storage
+The _______ is a device that converts digital signals into analog signals.\n
+Modem
+_______ is the process of copying data from a computer to an external storage device.\n
+Backing up
+The _______ is a software program that controls the basic operations of a computer system.\n
+BIOS
+_______ is a programming language commonly used for creating dynamic web pages.\n
+PHP
+The _______ is a type of computer network that connects devices within a limited area, such as a home or office.\n
+LAN

@@ -1,0 +1,60 @@
+The _______ is the longest side of a right-angled triangle.\n
+Hypotenuse
+_______ is the branch of mathematics that deals with the study of quantity, structure, space, and change.\n
+Mathematics
+The _______ is the point where the x-axis and y-axis intersect on a coordinate plane.\n
+Origin
+The _______ is a number that represents the ratio of the circumference of a circle to its diameter.\n
+Pi
+_______ is a branch of mathematics that deals with the study of numbers and their properties.\n
+Number theory
+A _______ is a polygon with five sides.\n
+Pentagon
+The _______ is the result of adding a group of numbers and then dividing by the count of those numbers.\n
+Mean
+_______ is a branch of mathematics that deals with the study of shapes, sizes, and properties of space.\n
+Geometry
+The _______ is the amount of space inside a 3-dimensional object.\n
+Volume
+A number that is divisible only by 1 and itself is called a _______.\n
+Prime number
+The _______ is the set of all points in a plane that are equidistant from a given point called the center.\n
+Circle
+The _______ is the study of relationships between angles and sides of triangles.\n
+Trigonometry
+The _______ is a number multiplied by itself to produce another number.\n
+Square root
+_______ is a branch of mathematics that deals with the study of change and motion.\n
+Calculus
+The _______ is a line that divides a figure into two congruent parts.\n
+Line of symmetry
+The _______ is the result of multiplying a group of numbers.\n
+Product
+A number that can be expressed as the ratio of two integers is called a _______ number.\n
+Rational
+_______ is a branch of mathematics that deals with the study of patterns and relationships.\n
+Algebra
+The _______ is the result of subtracting one number from another.\n
+Difference
+A number that is greater than 1 and has more than two factors is called a _______ number.\n
+Composite
+_______ is a branch of mathematics that deals with the study of logic and sets.\n
+Discrete mathematics
+The _______ is the amount of space enclosed by the boundaries of a 2-dimensional object.\n
+Area
+A polygon with six sides is called a _______.\n
+Hexagon
+_______ is a branch of mathematics that deals with the study of angles, lines, and shapes.\n
+Euclidean geometry
+The _______ is a value or number that is completely surrounded by parentheses.\n
+Innermost expression
+The _______ is a line that touches a curve at a single point without crossing it.\n
+Tangent
+_______ is the study of the properties and behavior of numbers.\n
+Number theory
+The _______ is the point where two sides of an angle intersect.\n
+Vertex
+A shape with four sides and four angles is called a _______.\n
+Quadrilateral
+The _______ is the largest positive integer that divides two or more numbers without leaving a remainder.\n
+GCD

@@ -1,0 +1,60 @@
+The first version of the macOS operating system was released in 2001?\n[1]True\n[2]False\n
+2
+The "Ctrl" key on a computer keyboard is short for "Control"?\n[1]True\n[2]False\n
+1
+The abbreviation "VPN" stands for Virtual Private Network?\n[1]True\n[2]False\n
+1
+The first version of Android was released in 2007?\n[1]True\n[2]False\n
+2
+The computer programming language JavaScript was developed by Microsoft?\n[1]True\n[2]False\n
+2
+The term "phishing" refers to attempting to obtain sensitive information by disguising as a trustworthy entity?\n[1]True\n[2]False\n
+1
+The first version of the Microsoft Office suite was released in the 1990s?\n[1]True\n[2]False\n
+1
+The computer mouse was invented in the 1960s?\n[1]True\n[2]False\n
+2
+The "www" in a website URL stands for "world wide web"?\n[1]True\n[2]False\n
+1
+The abbreviation "HTML" stands for Hyper Transfer Markup Language?\n[1]True\n[2]False\n
+2
+The first version of the Android operating system was named after a dessert?\n[1]True\n[2]False\n
+1
+The company Microsoft was founded by Bill Gates?\n[1]True\n[2]False\n
+1
+The term "emoji" refers to small digital images or icons used to express an idea or emotion?\n[1]True\n[2]False\n
+1
+The social media platform LinkedIn was founded in 2003?\n[1]True\n[2]False\n
+1
+The programming language Ruby was named after a gemstone?\n[1]True\n[2]False\n
+1
+The acronym "AI" stands for Artificial Intelligence?\n[1]True\n[2]False\n
+1
+The first version of the iOS operating system was released in 2007?\n[1]True\n[2]False\n
+1
+The term "malware" refers to software designed to cause damage to a computer system?\n[1]True\n[2]False\n
+1
+The first version of the Windows operating system was called Windows 95?\n[1]True\n[2]False\n
+2
+The abbreviation "URL" stands for Universal Resource Locator?\n[1]True\n[2]False\n
+2
+The first version of the macOS operating system was named after a big cat?\n[1]True\n[2]False\n
+1
+The term "cloud computing" refers to the delivery of computing services over the Internet?\n[1]True\n[2]False\n
+1
+The abbreviation "PDF" stands for Personal Data File?\n[1]True\n[2]False\n
+2
+The first version of the Android operating system was named after a fruit?\n[1]True\n[2]False\n
+1
+The term "cyberspace" refers to the virtual environment of the Internet?\n[1]True\n[2]False\n
+1
+The first version of the PlayStation gaming console was released in the 1990s?\n[1]True\n[2]False\n
+1
+The term "firewall" refers to hardware used to protect computer networks from unauthorized access?\n[1]True\n[2]False\n
+1
+The abbreviation "WWW" stands for World Wild Web?\n[1]True\n[2]False\n
+2
+The first version of the Windows operating system was released in 1983?\n[1]True\n[2]False\n
+2
+The term "Wi-Fi" stands for Wireless Fidelity?\n[1]True\n[2]False\n
+1

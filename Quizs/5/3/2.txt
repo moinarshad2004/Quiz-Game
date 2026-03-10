@@ -1,0 +1,60 @@
+The _______ is a type of computer memory that retains data even when the power is turned off.\n
+ROM
+_______ is a programming language commonly used for building mobile applications for iOS devices.\n
+Swift
+The _______ is a small piece of code embedded in web pages that collects and sends data to a third-party server.\n
+Cookie
+_______ is a type of software that allows users to access and view web pages on the internet.\n
+Web browser
+The _______ is a device used to connect multiple computers in a network to share resources and data.\n
+Network switch
+_______ is the process of converting digital signals into analog signals.\n
+Digital-to-Analog Conversion
+The _______ is a type of computer network that connects devices within a relatively small area, such as a building or campus.\n
+MAN
+_______ is a programming language commonly used for building dynamic web applications and websites.\n
+PHP
+The _______ is a type of software that enables users to create and edit documents, spreadsheets, and presentations.\n
+Office suite
+_______ is a form of online attack where hackers attempt to gain unauthorized access to a system by guessing passwords.\n
+Brute force attack
+The _______ is a device used to convert digital audio signals into analog audio signals.\n
+Digital-to-Analog Converter
+_______ is a programming language commonly used for building scalable and high-performance web applications.\n
+Node.js
+The _______ is a type of computer network that connects devices over long distances using telephone lines, fiber optics, or satellites.\n
+WAN
+_______ is a software application that enables users to create and edit vector graphics.\n
+Adobe Illustrator
+The _______ is a type of software that allows users to browse and access files stored on remote servers.\n
+FTP client
+_______ is a programming language commonly used for building dynamic and interactive web pages.\n
+JavaScript
+The _______ is a type of computer network that connects devices within a limited area, such as a home, office, or school.\n
+LAN
+_______ is a type of software that monitors and controls the operation of a computer system.\n
+Operating system
+The _______ is a device used to convert digital signals into analog signals for transmission over telephone lines.\n
+Modem
+_______ is the process of encoding data to make it unreadable to unauthorized users.\n
+Encryption
+The _______ is a type of computer memory that stores frequently used data to speed up processing.\n
+Cache memory
+_______ is a programming language commonly used for building desktop applications.\n
+C#
+The _______ is a software tool used to create and manage databases.\n
+DBMS
+_______ is a form of computer memory that stores data and instructions temporarily while the computer is running.\n
+RAM
+The _______ is a device that converts analog audio signals into digital audio signals.\n
+Analog-to-Digital Converter
+_______ is a type of computer network that connects devices using radio waves rather than cables.\n
+Wireless network
+The _______ is a programming language commonly used for building interactive and multimedia-rich web applications.\n
+Adobe Flash
+_______ is a technology that enables communication between devices using infrared light.\n
+IR communication
+The _______ is a software application used to protect a computer system from viruses, malware, and other threats.\n
+Antivirus software
+_______ is a type of software that simulates a physical computer system, allowing users to run multiple operating systems on a single machine.\n
+Virtualization software

@@ -1,0 +1,60 @@
+The Great Wall of China was built in the 16th century.\n[1] True\n[2] False\n
+2
+The Battle of Hastings took place in the year 1066.\n[1] True\n[2] False\n
+1
+The Roman Empire fell in the 5th century AD.\n[1] True\n[2] False\n
+1
+Joan of Arc was executed for heresy in the 15th century.\n[1] True\n[2] False\n
+1
+The American Revolution began in the 18th century.\n[1] True\n[2] False\n
+1
+The Renaissance period occurred during the Middle Ages.\n[1] True\n[2] False\n
+2
+The French Revolution lasted from 1789 to 1799.\n[1] True\n[2] False\n
+1
+The Industrial Revolution began in the 19th century.\n[1] True\n[2] False\n
+1
+The Berlin Wall fell in 1989.\n[1] True\n[2] False\n
+1
+The Spanish Inquisition targeted mainly Protestants.\n[1] True\n[2] False\n
+2
+The Battle of Waterloo was Napoleon's final defeat.\n[1] True\n[2] False\n
+1
+The Magna Carta was signed by King Henry VIII of England.\n[1] True\n[2] False\n
+2
+The Russian Revolution of 1917 led to the establishment of the Soviet Union.\n[1] True\n[2] False\n
+1
+The Battle of Midway was a turning point in World War II.\n[1] True\n[2] False\n
+2
+The Treaty of Versailles officially ended World War I.\n[1] True\n[2] False\n
+1
+Cleopatra was the last pharaoh of ancient Egypt.\n[1] True\n[2] False\n
+1
+The Battle of Gettysburg was fought during the American Civil War.\n[1] True\n[2] False\n
+1
+The Chinese Cultural Revolution occurred in the 20th century.\n[1] True\n[2] False\n
+1
+The Black Death originated in Asia.\n[1] True\n[2] False\n
+1
+The Declaration of Independence was adopted in 1776.\n[1] True\n[2] False\n
+1
+The Industrial Revolution began in England.\n[1] True\n[2] False\n
+1
+The Trojan War was fought between Greece and Persia.\n[1] True\n[2] False\n
+2
+The Vietnam War ended in the 1970s.\n[1] True\n[2] False\n
+1
+The Suez Canal connects the Mediterranean Sea to the Red Sea.\n[1] True\n[2] False\n
+1
+The Cold War was a conflict between the United States and China.\n[1] True\n[2] False\n
+2
+The Battle of Thermopylae was fought between the Greeks and the Persians.\n[1] True\n[2] False\n
+1
+The Renaissance began in Italy in the 14th century.\n[1] True\n[2] False\n
+1
+The Treaty of Tordesillas divided the New World between Spain and Portugal.\n[1] True\n[2] False\n
+1
+The Ottoman Empire was founded in the 15th century.\n[1] True\n[2] False\n
+1
+The French Revolution resulted in the rise of Napoleon Bonaparte.\n[1] True\n[2] False\n
+1

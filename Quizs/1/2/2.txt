@@ -1,0 +1,60 @@
+Mount Everest is located in the Himalayas?\n[1]True\n[2]False\n
+1
+The currency of Brazil is the real?\n[1]True\n[2]False\n
+1
+The longest river in Europe is the Danube?\n[1]True\n[2]False\n
+2
+The Great Wall of China is visible from space?\n[1]True\n[2]False\n
+2
+The capital of Australia is Sydney?\n[1]True\n[2]False\n
+2
+The human body has four lungs?\n[1]True\n[2]False\n
+2
+The sun is a planet?\n[1]True\n[2]False\n
+2
+The Pacific Ocean is the largest ocean on Earth?\n[1]True\n[2]False\n
+1
+The Sahara Desert is the largest desert in the world?\n[1]True\n[2]False\n
+1
+The Amazon River is the longest river in the world?\n[1]True\n[2]False\n
+1
+Diamonds are made of carbon?\n[1]True\n[2]False\n
+1
+The Statue of Liberty was a gift from France to the United States?\n[1]True\n[2]False\n
+1
+The Great Barrier Reef is located in the Atlantic Ocean?\n[1]True\n[2]False\n
+2
+The currency of Japan is the yen?\n[1]True\n[2]False\n
+1
+The Earth has only one moon?\n[1]True\n[2]False\n
+1
+The American Civil War ended in 1865?\n[1]True\n[2]False\n
+1
+The first man to step on the moon was Neil Armstrong?\n[1]True\n[2]False\n
+1
+The Nile River is the longest river in the world?\n[1]True\n[2]False\n
+1
+The Eiffel Tower is located in London?\n[1]True\n[2]False\n
+2
+The human body has three hearts?\n[1]True\n[2]False\n
+2
+The capital of Canada is Toronto?\n[1]True\n[2]False\n
+2
+The human brain weighs approximately 5 pounds?\n[1]True\n[2]False\n
+1
+The Statue of Liberty was a gift from the United States to France?\n[1]True\n[2]False\n
+2
+The fastest land animal is the cheetah?\n[1]True\n[2]False\n
+1
+The Great Wall of China is the longest wall in the world?\n[1]True\n[2]False\n
+1
+The Great Wall of China can be seen from space?\n[1]True\n[2]False\n
+1
+The largest organ in the human body is the liver?\n[1]True\n[2]False\n
+2
+The coldest temperature ever recorded on Earth was in Antarctica?\n[1]True\n[2]False\n
+1
+The Amazon Rainforest produces 20% of the world's oxygen?\n[1]True\n[2]False\n
+1
+The tallest mountain in the world is Mount Kilimanjaro?\n[1]True\n[2]False\n
+2

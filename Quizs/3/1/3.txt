@@ -1,0 +1,65 @@
+Which river is known as the "Father of Waters"?\n[1] Mississippi\n[2] Nile\n[3] Amazon\n[4] Ganges\n
+1
+The city of Wellington is the capital of which country?\n[1] New Zealand\n[2] Australia\n[3] Fiji\n[4] Samoa\n
+1
+Which of the following countries is located entirely within the Alps mountain range?\n[1] Switzerland\n[2] France\n[3] Italy\n[4] Germany\n
+1
+The Great Barrier Reef, the world's largest coral reef system, is located off the coast of which country?\n[1] Australia\n[2] Brazil\n[3] Philippines\n[4] Indonesia\n
+1
+Which of the following cities is located at the highest elevation?\n[1] La Paz\n[2] Kathmandu\n[3] Quito\n[4] Lhasa\n
+1
+The city of Cape Town is located in which country?\n[1] South Africa\n[2] Kenya\n[3] Mozambique\n[4] Tanzania\n
+1
+The Himalayas stretch across which continent?\n[1] Asia\n[2] Europe\n[3] Africa\n[4] South America\n
+1
+The city of Reykjavik is the capital of which country?\n[1] Iceland\n[2] Norway\n[3] Denmark\n[4] Sweden\n
+1
+The Sahara Desert is located in which continent?\n[1] Africa\n[2] Asia\n[3] South America\n[4] Australia\n
+1
+Which of the following countries is located on the island of Hispaniola?\n[1] Dominican Republic\n[2] Jamaica\n[3] Haiti\n[4] Cuba\n
+1
+The city of Anchorage is located in which U.S. state?\n[1] Alaska\n[2] Hawaii\n[3] California\n[4] Texas\n
+1
+The Panama Canal connects which two bodies of water?\n[1] Atlantic Ocean and Pacific Ocean\n[2] Caribbean Sea and Gulf of Mexico\n[3] Mediterranean Sea and Red Sea\n[4] North Sea and Baltic Sea\n
+1
+Which of the following countries does not have a coastline on the Black Sea?\n[1] Romania\n[2] Bulgaria\n[3] Turkey\n[4] Greece\n
+4
+The city of Casablanca is located in which country?\n[1] Morocco\n[2] Algeria\n[3] Tunisia\n[4] Libya\n
+1
+Which of the following countries is not located in Central America?\n[1] Colombia\n[2] Guatemala\n[3] Honduras\n[4] Costa Rica\n
+1
+The Strait of Gibraltar separates which two continents?\n[1] Europe and Africa\n[2] Europe and Asia\n[3] Asia and Africa\n[4] North America and South America\n
+1
+Lake Baikal, the deepest lake in the world, is located in which country?\n[1] Russia\n[2] China\n[3] Mongolia\n[4] Kazakhstan\n
+1
+Which mountain range is considered the longest in the world?\n[1] Andes\n[2] Alps\n[3] Himalayas\n[4] Rocky Mountains\n
+3
+Which of the following countries is the smallest by land area?\n[1] Monaco\n[2] Maldives\n[3] Singapore\n[4] Vatican City\n
+4
+The Suez Canal connects which two bodies of water?\n[1] Mediterranean Sea and Red Sea\n[2] Arabian Sea and Bay of Bengal\n[3] Persian Gulf and Gulf of Oman\n[4] Black Sea and Aegean Sea\n
+1
+Mount Kilimanjaro, Africa's highest peak, is located in which country?\n[1] Tanzania\n[2] Kenya\n[3] Uganda\n[4] Rwanda\n
+1
+Which of the following countries is not landlocked?\n[1] Bolivia\n[2] Paraguay\n[3] Switzerland\n[4] Hungary\n
+3
+The Great Victoria Desert is located in which country?\n[1] Australia\n[2] South Africa\n[3] Chile\n[4] Argentina\n
+1
+The city of Mumbai is located on the coast of which body of water?\n[1] Arabian Sea\n[2] Bay of Bengal\n[3] Indian Ocean\n[4] Persian Gulf\n
+1
+Which of the following rivers is the longest in Europe?\n[1] Volga\n[2] Danube\n[3] Rhine\n[4] Thames\n
+1
+The city of Vancouver is located in which Canadian province?\n[1] British Columbia\n[2] Alberta\n[3] Ontario\n[4] Quebec\n
+1
+Which of the following countries is located on the island of Borneo?\n[1] Indonesia\n[2] Philippines\n[3] Malaysia\n[4] Thailand\n
+3
+The city of Helsinki is the capital of which country?\n[1] Finland\n[2] Sweden\n[3] Norway\n[4] Denmark\n
+1
+The island of Madagascar is located off the coast of which continent?\n[1] Africa\n[2] Asia\n[3] South America\n[4] Australia\n
+1
+The Strait of Malacca connects which two bodies of water?\n[1] Andaman Sea and South China Sea\n[2] Arabian Sea and Bay of Bengal\n[3] Gulf of Thailand and Sulu Sea\n[4] Gulf of Aden and Red Sea\n
+1
+
+
+
+
+

@@ -1,0 +1,60 @@
+The capital of Italy is _______.\n
+Rome
+The largest city in China by population is _______.\n
+Shanghai
+The highest mountain peak in North America is _______.\n
+Mount McKinley
+The world's largest coral reef system is the _______.\n
+Great Barrier Reef
+The longest river in South Asia is the _______.\n
+Ganges
+The capital of Turkey is _______.\n
+Ankara
+The largest lake in Africa by surface area is _______.\n
+Lake Victoria
+The driest inhabited continent is _______.\n
+Australia
+The southernmost point of Africa is _______.\n
+Cape Agulhas
+The capital of Argentina is _______.\n
+Buenos Aires
+The world's largest natural arch is _______.\n
+Delicate Arch
+The largest island in the Mediterranean Sea is _______.\n
+Sicily
+The capital of Australia is _______.\n
+Canberra
+The largest desert in the world after Antarctica is the _______.\n
+Sahara Desert
+The highest mountain range outside of Asia is the _______.\n
+Andes
+The capital of Saudi Arabia is _______.\n
+Riyadh
+The largest island nation in the Caribbean is _______.\n
+Cuba
+The deepest lake in North America is _______.\n
+Crater Lake
+The longest river in Canada is the _______.\n
+Mackenzie River
+The capital of Nigeria is _______.\n
+Abuja
+The largest city in New Zealand is _______.\n
+Auckland
+The world's largest delta is the _______ \nDelta.
+Ganges-Brahmaputra
+The tallest waterfall in the world is _______.\n
+Angel Falls
+The highest capital city in the world is _______.\n
+La Paz, Bolivia
+The world's largest salt flat is the _______.\n
+Salar de Uyuni
+The largest city in South Africa is _______.\n
+Johannesburg
+The only continent with land in all four hemispheres is _______.\n
+Africa
+The capital of Canada is _______.\n
+Ottawa
+The world's largest sand island is _______.\n
+Fraser Island
+The narrow waterway that separates Asia and North America is the _______ \nStrait.
+Bering

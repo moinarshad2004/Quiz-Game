@@ -1,0 +1,60 @@
+What is the largest land animal?\n[1] Elephant \n[2] Giraffe \n[3] Hippopotamus \n[4] Rhinoceros\n
+1
+Which big cat is known for its distinctive black mane?\n[1] Lion \n[2] Tiger \n[3] Leopard \n[4] Cheetah\n
+1
+What is the largest species of bear?\n[1] Polar Bear \n[2] Grizzly Bear \n[3] Brown Bear \n[4] Panda Bear\n
+3
+Which animal is known for its ability to change its skin color to match its surroundings?\n[1] Chameleon \n[2] Komodo Dragon \n[3] Gecko \n[4] Iguana\n
+1
+What is the largest living primate?\n[1] Gorilla \n[2] Orangutan \n[3] Chimpanzee \n[4] Bonobo\n
+1
+Which bird is known for its long, curved bill and is often associated with tropical climates?\n[1] Toucan \n[2] Hummingbird \n[3] Woodpecker \n[4] Eagle\n
+1
+Which animal is known as the "King of the Jungle"?\n[1] Lion \n[2] Tiger \n[3] Leopard \n[4] Cheetah\n
+1
+What is the largest species of deer?\n[1] Moose \n[2] Elk \n[3] Red Deer \n[4] Reindeer\n
+1
+Which animal is known as the fastest land mammal?\n[1] Cheetah \n[2] Lion \n[3] Leopard \n[4] Tiger\n
+1
+What is the largest living reptile?\n[1] Saltwater Crocodile \n[2] Komodo Dragon \n[3] Green Anaconda \n[4] American Alligator\n
+1
+Which animal is known for its distinctive black and white stripes?\n[1] Zebra \n[2] Horse \n[3] Donkey \n[4] Giraffe\n
+1
+What is the largest species of penguin?\n[1] Emperor Penguin \n[2] King Penguin \n[3] Adélie Penguin \n[4] Gentoo Penguin\n
+1
+Which big cat is known for its ability to roar but not purr?\n[1] Lion \n[2] Tiger \n[3] Leopard \n[4] Jaguar\n
+1
+What is the largest species of shark?\n[1] Whale Shark \n[2] Great White Shark \n[3] Hammerhead Shark \n[4] Tiger Shark\n
+1
+Which animal is known as the "Gentle Giant" of the ocean?\n[1] Whale Shark \n[2] Blue Whale \n[3] Giant Squid \n[4] Manta Ray\n
+2
+What is the largest species of big cat?\n[1] Siberian Tiger \n[2] Bengal Tiger \n[3] African Lion \n[4] Liger\n
+1
+Which animal is known for its ability to hang upside down and sleep?\n[1] Sloth \n[2] Koala \n[3] Bat \n[4] Lemur\n
+3
+What is the largest species of eagle?\n[1] Harpy Eagle \n[2] Golden Eagle \n[3] Bald Eagle \n[4] Wedge-tailed Eagle\n
+4
+Which animal is known as the "King of the Arctic"?\n[1] Polar Bear \n[2] Arctic Fox \n[3] Arctic Wolf \n[4] Walrus\n
+1
+What is the largest species of catfish?\n[1] Mekong Giant Catfish \n[2] Wels Catfish \n[3] Tiger Catfish \n[4] Redtail Catfish\n
+1
+Which animal is known for its ability to mimic human speech?\n[1] Parrot \n[2] Crow \n[3] Raven \n[4] Starling\n
+1
+What is the largest species of kangaroo?\n[1] Red Kangaroo \n[2] Eastern Grey Kangaroo \n[3] Western Grey Kangaroo \n[4] Wallaroo\n
+1
+Which bird is known for its elaborate courtship dance?\n[1] Peacock \n[2] Flamingo \n[3] Ostrich \n[4] Crane\n
+1
+What is the largest species of lizard?\n[1] Komodo Dragon \n[2] Monitor Lizard \n[3] Gila Monster \n[4] Iguana\n
+1
+Which animal is known for its ability to spray a noxious odor when threatened?\n[1] Skunk \n[2] Ferret \n[3] Otter \n[4] Mongoose\n
+1
+What is the largest species of seal?\n[1] Elephant Seal \n[2] Harbor Seal \n[3] Leopard Seal \n[4] Weddell Seal\n
+1
+Which animal is known as the "Giant Panda"?\n[1] Panda \n[2] Red Panda \n[3] Sun Bear \n[4] Sloth Bear\n
+1
+What is the largest species of owl?\n[1] Eurasian Eagle-Owl \n[2] Great Horned Owl \n[3] Snowy Owl \n[4] Barn Owl\n
+1
+Which animal is known for its ability to change its skin color for camouflage?\n[1] Cuttlefish \n[2] Octopus \n[3] Squid \n[4] Jellyfish\n
+1
+What is the largest species of sea turtle?\n[1] Leatherback Turtle \n[2] Green Turtle \n[3] Loggerhead Turtle \n[4] Hawksbill Turtle\n
+1

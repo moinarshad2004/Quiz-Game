@@ -1,0 +1,60 @@
+Penguins are capable of flight.\n[1]True\n[2]False\n
+2
+Elephants are the only mammals that cannot jump.\n[1]True\n[2]False\n
+1
+Kangaroos can only move by hopping.\n[1]True\n[2]False\n
+1
+Koalas are bears.\n[1]True\n[2]False\n
+2
+The cheetah is the fastest land animal.\n[1]True\n[2]False\n
+1
+All snakes are venomous.\n[1]True\n[2]False\n
+2
+Bats are blind.\n[1]True\n[2]False\n
+2
+The blue whale is the largest animal on Earth.\n[1]True\n[2]False\n
+1
+The Tasmanian devil is a marsupial.\n[1]True\n[2]False\n
+1
+The grizzly bear is a subspecies of the black bear.\n[1]True\n[2]False\n
+1
+The platypus lays eggs.\n[1]True\n[2]False\n
+1
+The koala's diet consists mainly of eucalyptus leaves.\n[1]True\n[2]False\n
+1
+Bees make honey from pollen.\n[1]True\n[2]False\n
+1
+Crocodiles are reptiles.\n[1]True\n[2]False\n
+1
+The African elephant is the largest land animal.\n[1]True\n[2]False\n
+1
+Polar bears are native to Antarctica.\n[1]True\n[2]False\n
+2
+The Komodo dragon is the largest lizard in the world.\n[1]True\n[2]False\n
+1
+Alligators and crocodiles are the same species.\n[1]True\n[2]False\n
+2
+The giant panda is native to Japan.\n[1]True\n[2]False\n
+2
+The Bengal tiger is the largest tiger species.\n[1]True\n[2]False\n
+1
+The cassowary is a flightless bird.\n[1]True\n[2]False\n
+1
+Owls can rotate their heads 360 degrees.\n[1]True\n[2]False\n
+1
+Cheetahs are primarily nocturnal animals.\n[1]True\n[2]False\n
+2
+Giraffes have the same number of vertebrae in their necks as humans.\n[1]True\n[2]False\n
+1
+Emus are native to Australia.\n[1]True\n[2]False\n
+1
+Hippopotamuses spend most of their time in the water.\n[1]True\n[2]False\n
+1
+The blue-ringed octopus is one of the deadliest creatures in the ocean.\n[1]True\n[2]False\n
+1
+Seals are mammals.\n[1]True\n[2]False\n
+1
+Sloths are known for their fast movements.\n[1]True\n[2]False\n
+2
+The tiger is the largest member of the cat family.\n[1]True\n[2]False\n
+1

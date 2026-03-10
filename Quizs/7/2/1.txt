@@ -1,0 +1,60 @@
+The Quran is the holy book of Christianity.\n[1]True\n[2]False\n
+2
+Hinduism is the oldest religion in the world.\n[1]True\n[2]False\n
+1
+Buddhism originated in China.\n[1]True\n[2]False\n
+2
+Islam is monotheistic.\n[1]True\n[2]False\n
+1
+Christianity is the most practiced religion in the world.\n[1]True\n[2]False\n
+1
+The Dalai Lama is the spiritual leader of Islam.\n[1]True\n[2]False\n
+2
+Sikhism originated in India.\n[1]True\n[2]False\n
+1
+Judaism has no concept of an afterlife.\n[1]True\n[2]False\n
+2
+The Vedas are the sacred texts of Christianity.\n[1]True\n[2]False\n
+2
+Shintoism is primarily practiced in South America.\n[1]True\n[2]False\n
+2
+The Bhagavad Gita is a Hindu scripture.\n[1]True\n[2]False\n
+1
+Confucianism originated in Japan.\n[1]True\n[2]False\n
+2
+The Pope is the spiritual leader of Islam.\n[1]True\n[2]False\n
+2
+Zoroastrianism is one of the oldest monotheistic religions.\n[1]True\n[2]False\n
+1
+The Torah is the holy book of Judaism.\n[1]True\n[2]False\n
+1
+The Prophet Muhammad founded Buddhism.\n[1]True\n[2]False\n
+2
+Hinduism worships only one god.\n[1]True\n[2]False\n
+2
+Buddhism was founded in the 5th century BCE.\n[1]True\n[2]False\n
+1
+Islam was founded by Siddhartha Gautama.\n[1]True\n[2]False\n
+2
+Shintoism is the indigenous religion of Japan.\n[1]True\n[2]False\n
+1
+The Ten Commandments are central to Hinduism.\n[1]True\n[2]False\n
+2
+Christianity has no concept of karma.\n[1]True\n[2]False\n
+1
+Sikhism teaches belief in one god.\n[1]True\n[2]False\n
+1
+Judaism has a sacred text called the Talmud.\n[1]True\n[2]False\n
+1
+The Lotus Sutra is a central scripture in Buddhism.\n[1]True\n[2]False\n
+1
+Hinduism is the predominant religion in India.\n[1]True\n[2]False\n
+1
+Islam was founded by Abraham.\n[1]True\n[2]False\n
+2
+Buddhism teaches the concept of reincarnation.\n[1]True\n[2]False\n
+1
+The Wailing Wall is a sacred site in Christianity.\n[1]True\n[2]False\n
+2
+Shintoism is an offshoot of Buddhism.\n[1]True\n[2]False\n
+2

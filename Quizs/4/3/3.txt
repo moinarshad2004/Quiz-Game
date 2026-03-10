@@ -1,0 +1,60 @@
+The _______ is a number that represents the ratio of the circumference of a circle to its diameter.\n
+Pi
+_______ is the branch of mathematics that deals with the study of change and motion.\n
+Calculus
+The _______ is a polygon with eight sides.\n
+Octagon
+In a right-angled triangle, the side opposite the right angle is called the _______.\n
+Hypotenuse
+_______ is the branch of mathematics that deals with the study of quantity, structure, space, and change.\n
+Mathematics
+The _______ is the set of all real numbers that can be expressed as a ratio of two integers.\n
+Rational numbers
+_______ is a branch of mathematics concerned with the study of relationships between lengths, angles, and areas of triangles and their counterparts.\n
+Trigonometry
+A shape with three straight sides and three angles is called a _______.\n
+Triangle
+The _______ is the result of raising a number to an exponent.\n
+Power
+_______ is the study of the properties and behavior of numbers.\n
+Number theory
+The _______ is the longest side of a right-angled triangle.\n
+Hypotenuse
+_______ is a mathematical operation that finds the product of two numbers.\n
+Multiplication
+A shape with four sides, where opposite sides are equal and parallel, is called a _______.\n
+Quadrilateral
+The _______ is the number that represents the sum of a set of numbers divided by the total count of those numbers.\n
+Mean or Average
+_______ is a branch of mathematics that deals with the study of logic and sets.\n
+Discrete mathematics
+The _______ is a device used to perform arithmetic and logical operations.\n
+Calculator
+A _______ is a straight line that touches a curve at a single point without crossing it.\n
+Tangent
+The _______ is the result of adding a group of numbers and then dividing by the count of those numbers.\n
+Mean
+_______ is a branch of mathematics that deals with the study of patterns and relationships.\n
+Algebra
+The _______ is the amount of space enclosed by the boundaries of a 2-dimensional object.\n
+Area
+A polygon with five sides is called a _______.\n
+Pentagon
+The _______ is the study of relationships between angles and sides of triangles.\n
+Trigonometry
+_______ is the branch of mathematics that deals with the study of shapes, sizes, and properties of space.\n
+Geometry
+The _______ is a device used to scan printed documents and convert them into digital format.\n
+Scanner
+_______ is a branch of mathematics that deals with the study of change and motion.\n
+Calculus
+The _______ is the result of multiplying a group of numbers.\n
+Product
+_______ is a branch of mathematics that deals with the study of numbers and their properties.\n
+Number theory
+The _______ is the point where the x-axis and y-axis intersect on a coordinate plane.\n
+Origin
+A shape with six sides is called a _______.\n
+Hexagon
+The _______ is the numerical value of the ratio of the circumference of a circle to its radius.\n
+Pi
